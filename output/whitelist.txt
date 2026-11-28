@@ -1,6 +1,6 @@
 ! Title: Final Whitelist
-! Updated: 2026-11-28 07:17:51
-! Rules: 11438
+! Updated: 2026-11-28 19:48:50
+! Rules: 11431
 !
 ! --- LINKS ---
 ! > Whitelist: https://raw.githubusercontent.com/hoafd/adguard_filters/main/output/whitelist.txt
@@ -614,6 +614,7 @@
 @@||adfly.cc^
 @@||adfoc.us^
 @@||adform.com^
+@@||adfractal.com^
 @@||adialerts.com^
 @@||adil.win^
 @@||adj.st^
@@ -1740,6 +1741,8 @@
 @@||casinurl.io^
 @@||casio.link^
 @@||caslinks.com^
+@@||casnest.com^
+@@||casqaro.com^
 @@||casualient.com^
 @@||catalio.co^
 @@||catchingtherain.com^
@@ -2050,7 +2053,6 @@
 @@||clipmy.link^
 @@||clipperlink.com^
 @@||clipurl.com^
-@@||clipurl.us^
 @@||clipy.cx^
 @@||cliq.ing^
 @@||cliq.page^
@@ -2535,7 +2537,6 @@
 @@||di.sn^
 @@||dia.so^
 @@||diagmon-serviceapi.samsungdm.com^$important
-@@||diato.lol^
 @@||dibb.me^
 @@||did.li^
 @@||diek.li^
@@ -2601,7 +2602,6 @@
 @@||dmprd.com^
 @@||dmreg.co^
 @@||dmvrenew.com^
-@@||dn303.online^
 @@||dna360.tw^
 @@||dndii.com^
 @@||dnl.biz.id^
@@ -2713,7 +2713,6 @@
 @@||durl.in^
 @@||dus.im^
 @@||dv.gd^
-@@||dviel.com^
 @@||dvlr.it^
 @@||dvo.tips^
 @@||dvrv.ai^
@@ -3136,7 +3135,6 @@
 @@||flattools.com^
 @@||flbox.com^
 @@||flexjetcareers.com^
-@@||flextrig.com^
 @@||flic.kr^
 @@||flickerlink.com^
 @@||flickier.net^
@@ -3872,7 +3870,6 @@
 @@||hive.arf.dev^
 @@||hivy.net^
 @@||hjkl.fr^
-@@||hjl.me^
 @@||hk6vdj4z.click^
 @@||hko.nu^
 @@||hl7.me^
@@ -4749,6 +4746,7 @@
 @@||lc-s.co^
 @@||lc.cx^
 @@||lccs.ovh^
+@@||lckyrll.com^
 @@||lcp.ovh^
 @@||lcut.in^
 @@||lddy.no^
@@ -5599,6 +5597,7 @@
 @@||masl.to^
 @@||masterlink.dev^
 @@||masuk-id.info^
+@@||masuk.cfd^
 @@||masy.uk^
 @@||matei.org^
 @@||mathmayr.com^
@@ -6428,7 +6427,6 @@
 @@||opent2.com^
 @@||opetsalman.biz.id^
 @@||opf.sh^
-@@||opizo.com^
 @@||opkale.me^
 @@||opli.xyz^
 @@||oplink.club^
@@ -7587,7 +7585,6 @@
 @@||scissorcut.vercel.app^
 @@||sck.io^
 @@||sclix.com^
-@@||scm.community^
 @@||scm.events^
 @@||scmexpo.com^
 @@||scnindustrial.com^
@@ -8146,7 +8143,6 @@
 @@||shrtn.app^
 @@||shrtn.ee^
 @@||shrtn.io^
-@@||shrtna.com^
 @@||shrtq.link^
 @@||shrtr.cc^
 @@||shrtso.com^
@@ -8184,6 +8180,7 @@
 @@||sibly.ir^
 @@||sic.onl^
 @@||sicax.net^
+@@||sicepat.link^
 @@||sidji.link^
 @@||sie.ag^
 @@||sieduc.digital^
@@ -8306,6 +8303,7 @@
 @@||smal.lu^
 @@||small.cat^
 @@||smallit.cc^
+@@||smalllink.pro^
 @@||smalllnk.com^
 @@||smalltoolkit.com^
 @@||smallu.link^
@@ -8769,6 +8767,7 @@
 @@||tags.adsafety.net^
 @@||tags.news.com.au^
 @@||tahmil.net^
+@@||tahuplay.urlklik.com^
 @@||tailscale.com^$important
 @@||tailtarget.com^
 @@||tailurl.com^
@@ -8928,7 +8927,6 @@
 @@||thetvdb.com^$important
 @@||theuitly.com^
 @@||theupconsult.com^
-@@||theurl.to^
 @@||theurlshortener.com^
 @@||thewee.link^
 @@||thewriterstechstop.com^
@@ -8975,7 +8973,6 @@
 @@||tikybio.com^
 @@||tilt.ltd^
 @@||tim.com.vc^
-@@||timessquarefacts.com^
 @@||timewatch.info^
 @@||timnao.link^
 @@||timxxx.ink^
@@ -9600,7 +9597,6 @@
 @@||unclic.info^
 @@||underswo.de^
 @@||undrarmr.co^
-@@||unelma.io^
 @@||unesa.xyz^
 @@||uni.cf^
 @@||uni.ms^
@@ -9817,7 +9813,6 @@
 @@||urlday.cc^
 @@||urlday.com^
 @@||urldeclic.com^
-@@||urldirect21-1.org^
 @@||urldn.com^
 @@||urlenco.de^
 @@||urlers.com^
@@ -10229,7 +10224,6 @@
 @@||vsl.im^
 @@||vstag.app.br^
 @@||vt802.us^
-@@||vtity.com^
 @@||vtns.io^
 @@||vtred.co^
 @@||vttje.top^
@@ -10635,7 +10629,6 @@
 @@||xxs.pt^
 @@||xxxdwz.cc^
 @@||xxxdwz.co^
-@@||xxxdwz.com^
 @@||xxxl.ink^
 @@||xy.ar^
 @@||xy2.eu^
