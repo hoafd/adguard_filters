@@ -1,7 +1,7 @@
 ! Title: Blocklist Part 1
-! Updated: 2026-12-12 05:37:33
-! Rules: 206275
-! Total Block Rules: 206275
+! Updated: 2026-12-13 04:10:18
+! Rules: 206599
+! Total Block Rules: 206599
 !
 ! --- LINKS ---
 ! > Whitelist: https://raw.githubusercontent.com/hoafd/adguard_filters/main/output/whitelist.txt
@@ -151,11 +151,11 @@
 /core/*$script,domain=gamek.vn|genk.vn|kenh14.vn|cafef.vn|thanhnien.vn
 /disable-devtool.min.js$script
 /giadinhonline.vn/files/qc/*
-/i.imgur.com/*.gif$domain=www.baprangtv.com|listnhacai88.com|rakhoizzc.cc
+/i.imgur.com/*.gif$domain=www.baprangtv.com|listnhacai88.com|rakhoizm.cc
 /jwplayer/vast.js$script
 /lv/esnk/*$script
 /newchill/*gif$image
-/player/html.php?aid=*&video_id=*&referer=https*xnhau.sale$domain=xnhau.sale
+/player/html.php?aid=*&video_id=*&referer=https*xnhau.nz$domain=xnhau.nz
 /player/jwplayer-*/vast.js$script
 /player/vast.js$script
 /plugins/AdsManager/*$script,~third-party
@@ -251,7 +251,6 @@ contuhoc.com##a[rel="noopener noreferrer"]
 cryptoviet.com##.widget-wrap.widget_text
 cunghocvui.com,checkscam.vn#%#//scriptlet("abort-current-inline-script", "document.addEventListener", "open")
 damconuong.cafe##.catfish-ad
-dandepadua.com###popup-ad-box
 dantri.com.vn###bannerMasthead
 danviet.vn###ads_inpage_bottom
 diadiem.com##.div_box_adv
@@ -275,7 +274,7 @@ film4k.net,film4k.pl##.unit-bar
 freeplayervideo.com,abysscdn.com,player-cdn.com###player + div[id]
 freeplayervideo.com,abysscdn.com,player-cdn.com,animesub.site##.jw-logo
 freeplayervideo.com,abysscdn.com,player-cdn.com,playhydrax.com#%#//scriptlet("abort-current-inline-script", "document.getElementById", "openPop")
-freeplayervideo.com,www.sieutamphim.cloud,player-cdn.com,hopphim.online,streamc.xyz,qmhv3.beer,cap3.video,qmh.garden#%#//scriptlet("set-constant", "open", "noopFunc")
+freeplayervideo.com,www.sieutamphim.cloud,player-cdn.com,hopphim.online,streamc.xyz,qmhv3.buzz,cap3.video,qmh.garden#%#//scriptlet("set-constant", "open", "noopFunc")
 freetube.com.mx###ads-1xbet-catfish
 fshare.vn###myElementz
 fullcliphot.org##div#recent-content:nth-of-type(1)
@@ -299,7 +298,7 @@ haysexvn.shop###vl-header-adx
 haysexvn.shop,viet69hayz.club##.popup
 hd1.xemtv.net##.sticky_bottom
 hentaibox.top##[id$="bnr"]
-hentaibox.top,vphimsex.net,cliphot69.garden,doctruyen3qhub.co,qmanga.art,hentaivkl.pro,buomtv.guru,truyenvn.sbs,javtiful.com,quatvn.here,phimsexhayvne.com,phim18hd.site,sexviet88.cam,sexnhanh3x.net,demo.14412882.com,hhtq5.vip,damconuong.cafe,truyenqqko.com,phimsexsuong3x.net,sayhentai.cx,lxmanga.top,www.baprangtv.com,www.sieutamphim.cloud,vevocloud.com,ftscontent.com,viet69.be,viet69vn.at,misskon.com,luottruyen22.com#%#//scriptlet("abort-current-inline-script", "WebAssembly", "instantiate")
+hentaibox.top,vphimsex.net,cliphot69.garden,doctruyen3qhub.co,qmanga.art,hentaivkl.pro,buomtv.guru,truyenvn.sbs,javtiful.com,quatvn.here,phimsexhayvne.com,phim18hd.site,sexviet88.cam,sexmupxinh.pro,demo.14412882.com,hhtq5.vip,damconuong.cafe,truyenqqko.com,phimsexsuong3x.net,sayhentai.cx,lxmanga.top,www.baprangtv.com,www.sieutamphim.cloud,vevocloud.com,ftscontent.com,viet69.be,viet69vn.at,misskon.com,luottruyen22.com#%#//scriptlet("abort-current-inline-script", "WebAssembly", "instantiate")
 hh2d.top#%#//scriptlet("abort-current-inline-script", "$", "adblock")
 hh3dhay.ceo,hhtq.sh###top_addd
 hhdragon.blog##.catfish-img
@@ -348,6 +347,7 @@ lmssplus.org##p[style="color: rgb(174, 174, 174); margin-top: 10px; margin-botto
 loigiaihay.com###countdown
 lrepacks.net#%#//scriptlet("abort-current-inline-script", "JSON.parse", "break;case $.")
 luatduonggia.vn##.ads-tags
+lulea-swedishlapland.com###popup-ad-box
 lxmanga.top#%#//scriptlet("abort-current-inline-script", "$", "PopUnder")
 mamphim.space##.modal-backdrop
 mangamori.dev##.pb-6.px-4.max-w-md.w-full.mx-auto
@@ -368,7 +368,7 @@ motchillw.ac,fcloud.live#%#//scriptlet("prevent-addEventListener","click", "link
 motchillxe.cc##.overlay-1
 motphimchilll.best###catfish_ad_top
 motphimz.to##.bg-black\/70.justify-center.items-center.flex.z-\[9999\].inset-0.fixed
-mv.phimmoiaz.cc,animesub.site,zpic.org,javgiga.wordpress.com,hoctot.hocmai.vn,truyenfull.live,player.phimapi.com,sachmoi.net,xfast.sbs,anime47.best,x.phimsexvn1.co.uk,qmhsex.website#%#//scriptlet("abort-on-property-read", "open")
+mv.phimmoiaz.cc,animesub.site,zpic.org,javgiga.wordpress.com,hoctot.hocmai.vn,truyenfull.live,player.phimapi.com,sachmoi.net,xfast.sbs,anime47.best,x.phimsexvn1.co.uk,qmhsex.cyou#%#//scriptlet("abort-on-property-read", "open")
 nettruyen17s.com##.ad_info
 nettruyenar.com,hhvsub1.com#%#//scriptlet("abort-current-inline-script", "WebAssembly", "globalThis")
 nettruyenviet10.com#%#//scriptlet("abort-current-inline-script", "JSON", "fromCharCode")
@@ -394,7 +394,7 @@ phimdacap.tv###ads-popup
 phimmoic.vc##.bg-black\/70.justify-center.items-center.flex.z-\[9999\].inset-0.fixed
 phimmoichillz.top###pm_quangcao
 phimmoihd.shop##.\32 xl\:left-2.sm\:left-1.left-0.-translate-y-1\/2.z-40.top-1\/2.fixed
-phimsexsuong3x.net,sexhihi18.biz,javhdz.shop,laalmirchitakeaway.co.uk##.catfish-bottom
+phimsexsuong3x.net,txsexhihi.com,javhdz.shop,laalmirchitakeaway.co.uk##.catfish-bottom
 phimsexvietnhat.net#%#//scriptlet("abort-current-inline-script", "window.addEventListener", "Ads")
 phimtuoitho.tv#%#//scriptlet("abort-current-inline-script", "document.documentElement", "break;case $.")
 phimvs.sbs###mb-catfish
@@ -409,23 +409,23 @@ prd.api.bleacherreport.com^
 pxhero.net#%#//scriptlet("prevent-setTimeout", "ads_num")
 qdnd.vn##.box-banner
 qmanga.art,khotruyen.ac##.gwd-banner-image
-qmhv3.beer##.global-sticky-ads
+qmhv3.buzz##.global-sticky-ads
 quantrimang.com###adrighttop
 quatvn.here###afterContentAds
 quykhu.com#@#[class^="div-gpt-ad"]
-rakhoizzc.cc###wap_bottombanner
+rakhoizm.cc###wap_bottombanner
 reatimes.vn##div[class^="adv-"]
 rophim10.asia##.adserver
 rophimz.to,mamphim.space,rophim1.space##.sspp-area
 rophimz.to,motphimz.to,phimmoic.vc#%#//scriptlet("prevent-addEventListener", "click", "ads")
-rphang.land###aboveFirstPost
-rphang.land,misskon.com#%#//scriptlet("abort-current-inline-script", "document.querySelectorAll", "popMagic")
+rphang.bid###aboveFirstPost
+rphang.bid,misskon.com#%#//scriptlet("abort-current-inline-script", "document.querySelectorAll", "popMagic")
 sachmoi.net##.boxzilla-bottom-right-container
 saostar.vn###mobi-top
 sayhentai.cx#@#.c-ads
 sex.javnong.cc#%#//scriptlet("abort-on-property-read", "Math.round")
-sexnhanh3x.net##.catfix
-sexnhanh3x.net,sexhihi18.biz,laalmirchitakeaway.co.uk##.catfish-top
+sexmupxinh.pro##.catfix
+sexmupxinh.pro,txsexhihi.com,laalmirchitakeaway.co.uk##.catfish-top
 sexphimhayw.pro,xphimsexvl.com##.quangcaomobile
 sextop.asia##div[style^="position:fixed;inset:0px;z-index:100000;"]
 sextop.asia,dynadot.rsocdomains.com###video_player ~ div[id]
@@ -487,7 +487,7 @@ truyenqqko.com,pagerrentablespotlight.com###ad_info_top
 truyensextv.com,lxmanga.top##.sticky-footer
 truyensextv.com,yanhh3d.you,x.chinav.sex#%#//scriptlet("abort-current-inline-script", "document.addEventListener", "opup")
 truyensieuhay.com##.footer-info
-truyensieuhay.com,animesub.site,quangcaoyenbai.com,phimvs.sbs,thefaplive.com,mv.dailyphimz.com,mv.phimbathu.one,sexhihi18.biz,anime47.best,phimhdc.com,honghotduongpho.vn,comong.info,qmhsex.website#%#//scriptlet("abort-on-property-read", "document.cookie")
+truyensieuhay.com,animesub.site,quangcaoyenbai.com,phimvs.sbs,thefaplive.com,mv.dailyphimz.com,mv.phimbathu.one,txsexhihi.com,anime47.best,phimhdc.com,honghotduongpho.vn,comong.info,qmhsex.cyou#%#//scriptlet("abort-on-property-read", "document.cookie")
 truyensieuhay.com,hhtrungquoc9.com,hhtq13.vip,hhtq3d.net###topbanner
 tuoitre.vn###LeaderBoardTop
 tuoitre.vn,vnexpress.net###admbackground
@@ -526,7 +526,7 @@ vnesports.net##.banner_site
 vnexpress.net###banner_top
 voz.vn###floating-ad-img-container
 vozer.net##.Notices.PanelScroller
-vphimsex.net,sexnhanh3x.net,sexhihi18.biz,sexviet88.ink##.xx-ads
+vphimsex.net,sexmupxinh.pro,txsexhihi.com,sexviet88.ink##.xx-ads
 vuonhoalan.net##.content_middle_rightbar
 webhoctienganh.com##.button-action-float-banner
 wikidichvn.com,metruyenchuvn.org,doctruyenqq.net###flyer
@@ -562,7 +562,7 @@ xem1080.com##.banner-masthead
 xem20.net#%#//scriptlet("json-prune", "props.children.[].props.tvc")
 xfast.sbs###overlay
 xiuren.org###bannerIn
-xnhau.sale##.fp-ui>div[style]
+xnhau.nz##.fp-ui>div[style]
 xnxx-sex-videos.com#%#//scriptlet("abort-current-inline-script", "setTimeout", "window.location")
 xnxx.com###content-ad-top-zone
 yanhh3d.you,hhtm.shop###catfish-ads
@@ -770,6 +770,7 @@ zpic.org##.ad-banner
 ||0fmm.com^
 ||0fs3mb0hh7.com^
 ||0fs6pe6w0j.com^
+||0gceg2w8jb4hkgq.s3.ap-south-1.amazonaws.com^
 ||0grzr3u2t.com^
 ||0gw7e6s3wrao9y3q.pro^
 ||0h9yewgei.com^
@@ -1287,7 +1288,6 @@ zpic.org##.ad-banner
 ||13jhmpv.3yr8vql5go73y864.cyou^
 ||13js1lbtbj3.sparkloop.app^
 ||13p76nnir.de^
-||14-0-204-188.static.pccw-hkt.com^
 ||14.net.easyjet.com^
 ||1414.hexa.su^
 ||1437953666.rsc.cdn77.org^
@@ -1354,7 +1354,6 @@ zpic.org##.ad-banner
 ||1736js66.com^
 ||177o.com^
 ||178.248.3.202.ll.sta.mana.pf^
-||179.248.3.202.ll.sta.mana.pf^
 ||17ce57fe70.com^
 ||17co2k5a.de^
 ||17do048qm.de^
@@ -1525,6 +1524,7 @@ zpic.org##.ad-banner
 ||1gbjadpsq.de^
 ||1gj8lhfa1.com^
 ||1gqd0o687z.com^
+||1gupi132nhmon7vwz.cfd^
 ||1gvzhr49e.com^
 ||1h90ydceq.com^
 ||1hcgomshd.com^
@@ -1614,6 +1614,7 @@ zpic.org##.ad-banner
 ||1pqfa71mc.de^
 ||1pt7wq8di.com^
 ||1push.io^
+||1qb9v7nu97nq1olnk7h7i19im9frvmm3kyp.cfd^
 ||1qe.info^
 ||1qggpwzly2i55519nnb1b9r.cfd^
 ||1qgxtxd2n.com^
@@ -2231,6 +2232,7 @@ zpic.org##.ad-banner
 ||365.freeonlinegayporn.com^
 ||365bet.shop^
 ||365dmp.com^
+||36756d7079.com^
 ||367p.com^
 ||3696a16444.com^
 ||36b6cbc328.d1052f9663.com^
@@ -2600,6 +2602,8 @@ zpic.org##.ad-banner
 ||48dd51f81a.com^
 ||48dswtxkw.com^
 ||48f0bc78f9.com^
+||48ii3ig63puv3plz.cfd^
+||48qi31o7wrj9i.s3.ap-south-1.amazonaws.com^
 ||48r3l2u5l2.com^
 ||48z7wyjdsywu.www.revistaferramental.com.br^
 ||49.275l9k8gt6hiip9nu948.cyou^
@@ -2742,6 +2746,7 @@ zpic.org##.ad-banner
 ||4w3ol467n.com^
 ||4w54d7rjg.com^
 ||4wbvq8yl2.com^
+||4whm8f3bi69yu38np9tpwpg.rest^
 ||4wnetwork.com^
 ||4wppcr4tenfwjfl72vm2v.cfd^
 ||4wym8gups.com^
@@ -3354,6 +3359,7 @@ zpic.org##.ad-banner
 ||6qx7hmkp7l.cgkz1muftqyj3jh854cmc2c8.cyou^
 ||6qymnpzi.xyz^
 ||6rn05mmbct.ru^
+||6rt8rx5jkthofxb.cfd^
 ||6ru92m5g.xyz^
 ||6ruoo1fjuizfz1xzpmu2m55g.cfd^
 ||6s0zo8jzbb.com^
@@ -3381,6 +3387,7 @@ zpic.org##.ad-banner
 ||6x6iyrnym5uqpi.rest^
 ||6xegvp2jai.com^
 ||6xhhygpw2z8bnp2x1h26m4k762qyuy4pt.cfd^
+||6xio05cswqz4dl.s3.ap-south-1.amazonaws.com^
 ||6xmgu8ocyqj9ujfv8vbqv.y6c6518mol6ye73.cyou^
 ||6xu7at70ok.com^
 ||6y10di5jko.com^
@@ -3733,6 +3740,7 @@ zpic.org##.ad-banner
 ||86o5bui4n.com^
 ||86ryo1rfm7r7erxwp4.cfd^
 ||86tfl.3yg1jumo1xthkez6vgo6665.cyou^
+||86w26080j6.com^
 ||8707c7e689.dec0c1a14f.com^
 ||87130921-60-20220830152356.webstarterz.com^
 ||87665c98df.com^
@@ -4193,6 +4201,7 @@ zpic.org##.ad-banner
 ||9xmqne726ur9fp5eqcb52.cfd^
 ||9xob25oszs.com^
 ||9xxne23lm.com^
+||9yqewxlfgmzc7y.rest^
 ||9yspkomgq.com^
 ||9ywl0cwf7e37m5yi.tapin.gg^
 ||9z6p1shhsh.top^
@@ -4259,6 +4268,7 @@ zpic.org##.ad-banner
 ||a.arbona.hr^
 ||a.armystar.com^
 ||a.arnstroem.dk^
+||a.asdwq8.top^
 ||a.asvsm.com^
 ||a.atlrparis.com^
 ||a.atrium.si^
@@ -6956,6 +6966,7 @@ zpic.org##.ad-banner
 ||accessories.ubmfashion.com^
 ||accessoutrageousimpetuous.com^
 ||accessplug.com^
+||accesstelematics.com^
 ||accesstrade.co.id^
 ||accessv.org^
 ||accidentallyplatinumresistance.com^
@@ -8310,6 +8321,7 @@ zpic.org##.ad-banner
 ||adfox.cam^
 ||adfox.yandex.ru^
 ||adfpoint.com^
+||adfractal.com^
 ||adfree-stat.p3g.hu^
 ||adfrontiers.com^
 ||adfs.algomoneo.com^
@@ -8571,6 +8583,7 @@ zpic.org##.ad-banner
 ||admin.byte.in.ua^
 ||admin.darnelgroup.com^
 ||admin.dbzboutique.fr^
+||admin.gestroom.it^
 ||admin.gettopple.com^
 ||admin.giaminhmedia.vn^
 ||admin.growthwithhasan.com^
@@ -9124,7 +9137,7 @@ zpic.org##.ad-banner
 ||ads.betfair.com^
 ||ads.bethard.com^
 ||ads.bidspotter.co.uk^
-||ads.bizwd.net^$image,domain=dandepadua.com
+||ads.bizwd.net^$image,domain=lulea-swedishlapland.com
 ||ads.bkitsoftware.com^
 ||ads.bluelithium.com^
 ||ads.botbanhang.vn^
@@ -10202,6 +10215,7 @@ zpic.org##.ad-banner
 ||aentcj.kingarthurflour.com^
 ||aeoldjkiutpwj.site^
 ||aeoliserd.com^
+||aeonialblouses.rest^
 ||aeoniststance.com^
 ||aeonmedia.matomo.cloud^
 ||aeonoizq67.com^
@@ -10296,6 +10310,7 @@ zpic.org##.ad-banner
 ||afd.baidu.com^
 ||afdads.com
 ||afdbwq.blivakker.no^
+||afdcghrbqxxdr.space^
 ||afddnrtqjixxq.space^
 ||afdhlmqknpjuv.website^
 ||afdhozradikam.online^
@@ -10828,6 +10843,7 @@ zpic.org##.ad-banner
 ||aft.onderderadarfestival.nl^
 ||aft.superbash.hardfest-events.nl^
 ||aft.vrijenschede.nl^
+||aftbvaxdfccta.website^
 ||aftelecom.com.br^
 ||afterdownload.com^
 ||afterdownloads.com^
@@ -11361,6 +11377,7 @@ zpic.org##.ad-banner
 ||airconditionstrodefist.com^
 ||aircoolerone-sst.dealshopa.com^
 ||aircraftairliner.com^
+||aireencurl.com^
 ||airersalkyls.cfd^
 ||airfind.com^
 ||airfryertricks.com^
@@ -11381,6 +11398,7 @@ zpic.org##.ad-banner
 ||airshedcoart.com^
 ||airshipgraphs.qpon^
 ||airsick32.com^
+||airsomelarger.cyou^
 ||airst.giize.com^
 ||airtsroyalty.cyou^
 ||airwayhost.com^
@@ -12079,6 +12097,7 @@ zpic.org##.ad-banner
 ||almostextrudingmanhood.com^
 ||almosto.com
 ||almostunited.com^
+||almsjawhdtdel.space^
 ||almsmencatclawbindery.cyou^
 ||almssordorkidskin.cfd^
 ||alngdwetstglj.site^
@@ -15077,6 +15096,7 @@ zpic.org##.ad-banner
 ||antp1.omniture.com^
 ||antrumciphers.click^
 ||ants.vn^
+||antsyunboned.com^
 ||antvoice.com^
 ||antwort.hager.de^
 ||anubis-client-site.vercel.app^
@@ -15241,6 +15261,7 @@ zpic.org##.ad-banner
 ||apasshippest.cfd^
 ||apatheticformingalbeit.com^
 ||apathypungle.qpon^
+||apazigvkhkups.online^
 ||apbdefsgvncbw.site^
 ||apbjukta.com^
 ||apbowmogh.in^
@@ -15276,6 +15297,7 @@ zpic.org##.ad-banner
 ||apfbrk.butorline.hu^
 ||apfjzhkkbguoc.site^
 ||apfqoakmqrpqv.site^
+||apfsjhnfht.com^
 ||apfwuxficrfkr.website^
 ||apglinks.net^
 ||aphakicmazily.qpon^
@@ -17726,6 +17748,7 @@ zpic.org##.ad-banner
 ||argus.carddepot.com^
 ||argus.november.de^
 ||argus.umarbutler.com^
+||arhnpugivhra.in^
 ||arhzq.victimadvocacycenter.com^
 ||ariaclean.com^
 ||arian.arianperfumes.com^
@@ -17750,6 +17773,7 @@ zpic.org##.ad-banner
 ||arioteuge.qpon^
 ||ariotgribble.com^
 ||arisefeistyleery.com^
+||arisesalodian.com^
 ||arithmetic48.top^
 ||arithpouted.com^
 ||ariyayin.com^
@@ -18606,6 +18630,7 @@ zpic.org##.ad-banner
 ||athur.nlacollection.com^
 ||athuselevadores.com.br^
 ||athwartwhoafat.com^
+||athymybebleed.cyou^
 ||athyridlidgate.cyou^
 ||ati-a1.946d001b783803c1.xhst.bbci.co.uk^
 ||ati.allwyn.cz^
@@ -18767,6 +18792,7 @@ zpic.org##.ad-banner
 ||attivertura.com^
 ||attn.tv^
 ||attorney.findlaw.com^
+||attozgqfafig.in^
 ||attpmhuguafrl.space^
 ||attr-2p.com^
 ||attr-logs.*.amazonaws.com^
@@ -18920,6 +18946,7 @@ zpic.org##.ad-banner
 ||auhdzd.paprika-shopping.de^
 ||auhgh.ribboncheckup.com^
 ||auhmhbvsortpz.space^
+||auhqvwrbqvmle.website^
 ||auibdnglnixan.space^
 ||aujdoisblpboq.online^
 ||auk.muc-off.com^
@@ -19007,7 +19034,6 @@ zpic.org##.ad-banner
 ||authoritativepaulbasic.com^
 ||authoritieswoundjoint.com^
 ||authorizedimmediate.com^
-||authshipup.net^
 ||authslatteringmisinters.com^
 ||authsmtp.rottne.com^
 ||authsmtp.velpa.pl^
@@ -19141,6 +19167,7 @@ zpic.org##.ad-banner
 ||aviatorgragers.cyou^
 ||avidhosting.uk^
 ||avietcombank.com^
+||aviewcreplywhorls.cyou^
 ||avifwlqraveqt.online^
 ||avigatejungle.click^
 ||aviite.freaksstore.com^
@@ -19352,6 +19379,7 @@ zpic.org##.ad-banner
 ||awvurksfjrcbe.online^
 ||awvxvjmzoswzw.space^
 ||awvykqzkcdabd.site^
+||awweaxylfdhcv.website^
 ||awwepz.evenstadmusikk.no^
 ||awwzfykitvtbv.online^
 ||awzbijw.com^
@@ -19369,6 +19397,7 @@ zpic.org##.ad-banner
 ||ax4.xmoviesland.com^
 ||axabpelvjfqav.site^
 ||axacqy.henderson.ru^
+||axaiinrahtpzv.space^
 ||axb4.vivabox.it^
 ||axbhjugezguyh.space^
 ||axbmfnnfoynqv.online^
@@ -19626,10 +19655,10 @@ zpic.org##.ad-banner
 ||aytbhnsvjqdrv.site^
 ||aytgk8rfu4.com^
 ||ayub.cptz.wtf^
-||ayumiya.co.jp^
 ||ayupmd.furniturebox.no^
 ||ayuyublipped.com^
 ||ayvwhsqziyjts.site^
+||aywwuqcewtieo.online^
 ||aywzpgaejburp.site^
 ||ayxbetuxafa.com^
 ||ayxewp.lextenso.fr^
@@ -19644,6 +19673,7 @@ zpic.org##.ad-banner
 ||azadify.com^
 ||azadv.co.il^
 ||azafrancestrumprows.cfd^
+||azamzikbgscyk.space^
 ||azaob.sistaco.co.nz^
 ||azartcash.com^
 ||azartplay.com^
@@ -20035,6 +20065,7 @@ zpic.org##.ad-banner
 ||back.purityresearch.is^
 ||backachedimpleparalyses.com^
 ||backachegrudgesiamese.com^
+||backagereetle.rest^
 ||backbone.rossel.tech^
 ||backend-pixel.zotek.io^
 ||backend-sgtm.tugitark.com^
@@ -20079,6 +20110,7 @@ zpic.org##.ad-banner
 ||badmonner.s.gy^
 ||badnessgimmickposted.com^
 ||badsllcvgillm.space^
+||badtxqszkyfpd.online^
 ||badwolf.open-election-compass.com^
 ||badwtokg.com^
 ||badylenicesist.com^
@@ -20277,6 +20309,7 @@ zpic.org##.ad-banner
 ||bankingconcede.com^
 ||bankinghelpfuldestructive.com^
 ||banklienthong247.com^
+||banknagariamp.quest^
 ||bankquocte.weebly.com^
 ||bankruptcyrhodeisland.com^
 ||banks.adpinfo.com^
@@ -20762,6 +20795,7 @@ zpic.org##.ad-banner
 ||bcpkzibxkfogh.space^
 ||bcpnsajrgrlop.online^
 ||bcprm.com^
+||bcqdnvdfodwvu.space^
 ||bcqhr.thecomfy.com^
 ||bcr74meb.xyz^
 ||bcrct.bumpboxx.com^
@@ -21196,6 +21230,7 @@ zpic.org##.ad-banner
 ||begony.xyz^
 ||begopacas.com^
 ||begraindodder.cyou^
+||begrimebridely.com^
 ||begun.ru^
 ||begunksplints.com^
 ||beha.ksmobile.com^
@@ -21411,6 +21446,7 @@ zpic.org##.ad-banner
 ||besotclausdews.cyou^
 ||bespedyachted.cfd^
 ||bessttie.com^
+||bessyreddishguildic.cyou^
 ||besszeyyafqqe.site^
 ||best-cargo.ru^
 ||best-casino-malaysia-reviews.net.mydays.de^
@@ -21478,6 +21514,7 @@ zpic.org##.ad-banner
 ||bestidate4you.com^
 ||bestill.help.no^
 ||bestingevils.com^
+||bestocksimpled.cfd^
 ||bestodds.com^
 ||bestofferdirect.com^
 ||bestonlinecasino.club^
@@ -21541,6 +21578,7 @@ zpic.org##.ad-banner
 ||betteradsystem.com^
 ||betterbonnet.pro^
 ||bettercollective.rocks^
+||bettercraftmods.com^
 ||betterdata.kruu.com^
 ||betterdatabase.pro^
 ||betterdisplay.dev^
@@ -21600,6 +21638,7 @@ zpic.org##.ad-banner
 ||beyondwickedmapping.org^
 ||beyourxfriend.com^
 ||bez.vowega.de^
+||bezazzpastora.cfd^
 ||bezelsasianicberinse.qpon^
 ||bezhaicqxqaku.online^
 ||bf-ad.net^
@@ -21719,6 +21758,7 @@ zpic.org##.ad-banner
 ||bgnejjmqennoj.site^
 ||bgnrz.splashblanket.us^
 ||bgpbp.danielfootwear.com^
+||bgpbzahibpkda.website^
 ||bgpgfkaz.com^
 ||bgppjhokxhlaw.website^
 ||bgqamxuxabntp.space^
@@ -21754,6 +21794,7 @@ zpic.org##.ad-banner
 ||bh.bare-hands.de^
 ||bh.bengalhaat.com^
 ||bh3.net^
+||bhabarhyoids.cyou^
 ||bhaio.teleflora.com^
 ||bhaldailm.com^
 ||bhaoea.cn^
@@ -21762,6 +21803,7 @@ zpic.org##.ad-banner
 ||bhavkiyrxbifv.space^
 ||bhawtp.vitacost.com^
 ||bhbgd.silverjeans.ca^
+||bhbqucvximyls.space^
 ||bhbupjuxebpxd.online^
 ||bhbydrisbxmnu.site^
 ||bhcfpo.elfa.se^
@@ -22498,6 +22540,7 @@ zpic.org##.ad-banner
 ||bizographics.com^
 ||bizonads-ssp.com^
 ||bizosama.com^
+||bizrymvwrurky.online^
 ||bizspring.net^
 ||biztoolsbrief.com^
 ||bizua.com^
@@ -22645,6 +22688,7 @@ zpic.org##.ad-banner
 ||bkobvbznffrqy.website^
 ||bkogtr.vacationsbyrail.com^
 ||bkontegudnm.in^
+||bkpepxqlotjzh.website^
 ||bkpgkbkwiltyo.online^
 ||bkpjfenmzaqjl.site^
 ||bkpoef.jules.com^
@@ -23181,6 +23225,7 @@ zpic.org##.ad-banner
 ||bmulryyarqqmh.space^
 ||bmupametryuzx.space^
 ||bmurfsjsvvfhy.space^
+||bmutpdykyxulu.online^
 ||bmuyov.bobbibrown.co.kr^
 ||bmuzn.aviatorusa.com^
 ||bmvdqqwslbvyo.online^
@@ -23385,6 +23430,7 @@ zpic.org##.ad-banner
 ||boheachive.rest^
 ||bohee.med-gesund.de^
 ||bohiekaeuxuvi.site^
+||bohofusing.click^
 ||bohvjrtxqkmrx.space^
 ||boienstnqesh.com^
 ||boil.toshibavarmepumper.no^
@@ -23895,6 +23941,7 @@ zpic.org##.ad-banner
 ||bracketauthorizedportray.com^
 ||braconamphion.click^
 ||bragerserrano.cyou^
+||brahmsswarm.cfd^
 ||brahroahxht.in^
 ||brahuimiswendgranat.cfd^
 ||braillehungry.click^
@@ -24100,6 +24147,7 @@ zpic.org##.ad-banner
 ||bright-depression.pro^
 ||bright-sdk.com^
 ||bright.mailstrom.co^
+||bright.moonlightcodex.us^
 ||brightadnetwork.com^
 ||brightborder.me^
 ||brightborder.org^
@@ -24758,6 +24806,7 @@ zpic.org##.ad-banner
 ||buqohmcphqaboi.com^
 ||buqpacewtgrle.site^
 ||buram.xyz^
+||buraninox.com^
 ||burantawnily.com^
 ||burbarkholpen.com^
 ||burbledprilledmakua.qpon^
@@ -25201,6 +25250,7 @@ zpic.org##.ad-banner
 ||byhxgisewiorj.site^
 ||byinxmxfvtngv.website^
 ||byirzeamuu.com^
+||byitnzwnzagds.website^
 ||byjhazenf.com^
 ||byjnj.houseofhackney.com^
 ||byjpsr.bobags.com.br^
@@ -25227,6 +25277,7 @@ zpic.org##.ad-banner
 ||byscy.cn^
 ||bysdobjxcazfv.site^
 ||bysfnu.bodeboca.com^
+||byspellgappy.click^
 ||byspot.com^
 ||byspvudwx.com^
 ||bystroglaza.link^
@@ -25296,6 +25347,7 @@ zpic.org##.ad-banner
 ||bzrgbresuhvrw.space^
 ||bzrpp.nakednutrition.ca^
 ||bzrpvk.com^
+||bzrsgdjhbzpaq.website^
 ||bzsfvi.fnacpro.com^
 ||bztcjooivbndu.space^
 ||bztda.trycreate.co^
@@ -25517,6 +25569,7 @@ zpic.org##.ad-banner
 ||c48278fffa.fbe7024bc6.com^
 ||c499dd2e0e.0e743d6eaf.com^
 ||c4b720ded1.apps.iocnt.de^
+||c4bh4h9jk7vpo4crv7fyboe6h21qpq.cfd^
 ||c4dv.copinesdevoyage.com^
 ||c4f59ba59b.com^
 ||c4fyt.tremblant.ca^
@@ -25715,6 +25768,7 @@ zpic.org##.ad-banner
 ||cagealas.com^
 ||cageylogic.com^
 ||cagkpu.suitdirect.co.uk^
+||cagnfalse.cfd^
 ||cagngroggy.com^
 ||caheb.rails.com^
 ||cahjg.orbislifestyle.com^
@@ -25804,6 +25858,7 @@ zpic.org##.ad-banner
 ||calyclisuperb.cfd^
 ||calymmapoesy.qpon^
 ||calypsocapsule.com^
+||calypsosizing.click^
 ||calyxesmailie.cyou^
 ||cam-lolita.net^
 ||cam4flat.com^
@@ -27130,6 +27185,7 @@ zpic.org##.ad-banner
 ||causecherry.com^
 ||causeyexonian.com^
 ||causflivver.cyou^
+||cauteryjoey.com^
 ||cautionpepraising.com^
 ||cautious60.com^
 ||cautiouscherries.com^
@@ -27630,7 +27686,6 @@ zpic.org##.ad-banner
 ||cdn.fedsy.xyz^
 ||cdn.fedykr.com^
 ||cdn.fegivja.com^
-||cdn.file6.goodid.com^
 ||cdn.finnkone.fi^
 ||cdn.firstpromoter.com^
 ||cdn.foractiv.cz^
@@ -27703,7 +27758,7 @@ zpic.org##.ad-banner
 ||cdn.leightonbroadcasting.com^
 ||cdn.leuap.com^
 ||cdn.lfastcdn.com/2026/04/dzzmi8.gif$image
-||cdn.lfastcdn.com^*.gif$image,domain=bongdainfox.tv|rakhoizzc.cc
+||cdn.lfastcdn.com^*.gif$image,domain=bongdainfox.tv|rakhoizm.cc
 ||cdn.listrakbi.com^
 ||cdn.liveincamerette.it^
 ||cdn.lizn.com^
@@ -27887,6 +27942,8 @@ zpic.org##.ad-banner
 ||cdn.vitrum-vinum.de^
 ||cdn.vpeag.com^
 ||cdn.waii2.com^
+||cdn.warna-cloudinary.org^
+||cdn.warnamedia.club^
 ||cdn.webdelivery.biz^
 ||cdn.webhoctienganh.com/asset/home/img/banner/$image,domain=webhoctienganh.com
 ||cdn.webpushr.com^
@@ -28679,7 +28736,6 @@ zpic.org##.ad-banner
 ||checkeffect.at^
 ||checkerviet.win^
 ||checkfbviet.tk^
-||checkfivem.com^
 ||checkinidadd.com^
 ||checkitoutxx.com^
 ||checkm8.com^
@@ -28832,6 +28888,7 @@ zpic.org##.ad-banner
 ||chinhphu.kbshkdt.org^
 ||chinkleva.com^
 ||chipcardice.com^
+||chipcarreecasten.cyou^
 ||chipleader.com^
 ||chipmunk.sqltoapi.com^
 ||chipnarrativefatherinlaw.com^
@@ -28994,6 +29051,7 @@ zpic.org##.ad-banner
 ||chvfszwf.xn--strmfinder-2cb.dk^
 ||chvfszwf.xn--strmfinner-2cb.no^
 ||chwanakaro.com^
+||chwftlzmjkw.com^
 ||chwyt1hzb.com^
 ||chxfqemkekb.com^
 ||chxknzcvpciju.site^
@@ -29522,6 +29580,7 @@ zpic.org##.ad-banner
 ||cleverwebserver.com^
 ||clevi.com^
 ||clewfyrdung.com^
+||clffgmfjcjyla.website^
 ||clfpjxmwxzrqf.website^
 ||clhvo.yolotek.com^
 ||clhzet.ubierzswojesciany.pl^
@@ -30299,6 +30358,7 @@ zpic.org##.ad-banner
 ||clypeibogyism.com^
 ||clyss.customlanyard.net^
 ||clyssuswinkersbargeer.cfd^
+||clysterpisote.click^
 ||clzbgtoputumg.space^
 ||clzl.pro^
 ||cm-exchange.toast.com^
@@ -30671,6 +30731,7 @@ zpic.org##.ad-banner
 ||codata.ru^
 ||codb2b.shop^
 ||coddledcats.com^
+||coddledchacona.com^
 ||coddzsnuugtzf.space^
 ||code-garena-vn.com^
 ||code-lienquan-vn.com^
@@ -30701,6 +30762,7 @@ zpic.org##.ad-banner
 ||codsfocsle.cfd^
 ||coelarwhosome.com^
 ||coeliabumpee.com^
+||coelomeborgh.click^
 ||coendouspare.com^
 ||coerautsbdfpg.online^
 ||coercedtwerp.cfd^
@@ -32601,6 +32663,7 @@ zpic.org##.ad-banner
 ||corpsenoodleflakes.com^
 ||corpsesbuchloe.cfd^
 ||corpulentperjury.com^
+||corralprepuce.rest^
 ||corramba.lol^
 ||correa.ind.br^
 ||correctdialperch.com^
@@ -32624,6 +32687,7 @@ zpic.org##.ad-banner
 ||coryciathillerquintet.cfd^
 ||coryphstoma.com^
 ||coryzarescue.cfd^
+||corzclient.cc^
 ||corzclient.net^
 ||cos1999.top^
 ||cosbftje.sttgdc.com^
@@ -32669,6 +32733,7 @@ zpic.org##.ad-banner
 ||cotonamimbrue.com^
 ||cotorocarnate.cyou^
 ||cotrck.com^
+||cotsedemata.cfd^
 ||cottagewidowy.qpon^
 ||cottedepiglot.com^
 ||cotttortor.cyou^
@@ -33198,6 +33263,7 @@ zpic.org##.ad-banner
 ||cqsvolhdwirev.site^
 ||cqtek.mesotheliomasymptoms.com^
 ||cqtmotizjuvwe.online^
+||cqubbhshdhmiz.site^
 ||cqubdd.dailymailint.co.uk^
 ||cqubdd.metro.co.uk^
 ||cqubdd.thisismoney.co.uk^
@@ -33303,7 +33369,6 @@ zpic.org##.ad-banner
 ||crazylatchdisturbance.com^
 ||crazylovepartners.com^
 ||crazyrocket.io^
-||crazywickedaddiction.com^
 ||crazyworry.pro^
 ||crbbgate.com^
 ||crbcn.arialattner.com^
@@ -35080,6 +35145,7 @@ zpic.org##.ad-banner
 ||czwxxvdortbuh.space^
 ||czxbcy.com^
 ||czxewl.kumobeauty.com^
+||czxpbdaqldtot.site^
 ||czyiwbslpkcbq.site^
 ||czynhitkvjkkw.space^
 ||czyoaztpaplmd.space^
@@ -37346,7 +37412,7 @@ zpic.org##.ad-banner
 ||danaispeos.cfd^
 ||danatrak.com^
 ||danbo.org^
-||dance.bytecdn.cfd^*.gif$image,domain=qmhsex.website
+||dance.bytecdn.cfd^*.gif$image,domain=qmhsex.cyou
 ||dancingmarmot.com^
 ||dandagondola.com^
 ||dandieamobyr.cfd^
@@ -37474,6 +37540,7 @@ zpic.org##.ad-banner
 ||dash.fundlevel.co^
 ||dash.getsitecontrol.com^
 ||dash.kryon.one^
+||dash.mpf-ssd.space^
 ||dash.tmearn.com^
 ||dash.zintrack.com^
 ||dash58wl.com^
@@ -43628,6 +43695,7 @@ zpic.org##.ad-banner
 ||dblendcoatings.com^
 ||dblks.net^
 ||dblmj.shopavara.com^
+||dbmdcbdaopj.com^
 ||dbmgc.marleylilly.com^
 ||dbmlkpqrktyto.online^
 ||dbmyvl.apartmentfinder.com^
@@ -43820,6 +43888,7 @@ zpic.org##.ad-banner
 ||dckptvizkplre.space^
 ||dckquo.holzprofi24.de^
 ||dckyniuepompl.online^
+||dclcqiysoaphc.website^
 ||dcleuevkxvzmr.site^
 ||dclsrv.com^
 ||dcluc.boxousa.com^
@@ -44287,6 +44356,7 @@ zpic.org##.ad-banner
 ||del.sou.pp.ua^
 ||delateturtle.rest^
 ||delavic.delavictoriachocolates.com^
+||delawnbedin.cfd^
 ||delawstooded.com^
 ||delayeddisputecommotion.com^
 ||delayedjimjamseduct.cyou^
@@ -45566,6 +45636,7 @@ zpic.org##.ad-banner
 ||dijtvqgoemjhv.website^
 ||dijuvxuzjhkrb.website^
 ||dikastruthful.cfd^
+||dikdikszizia.cfd^
 ||diken.xyz^
 ||dikhsb.vividseats.com^
 ||dikocnfqrfmig.online^
@@ -45734,6 +45805,7 @@ zpic.org##.ad-banner
 ||disappearsurgery.com^
 ||disasterpreserved.com^
 ||disastrous-list.com^
+||disazoceasinghamilt.cyou^
 ||disbodyfashing.cfd^
 ||disbudswraths.com^
 ||discedebollen.click^
@@ -46054,6 +46126,7 @@ zpic.org##.ad-banner
 ||dk57sacpbi4by.cloudfront.net^
 ||dkabdsfb.www.mitforsikringstjek.dk^
 ||dkacs.airvidachambers.com^
+||dkagfcjncrowt.space^
 ||dkaktsb.icu^
 ||dkaon1jjeo.com^
 ||dkaoyunvretem.website^
@@ -46086,6 +46159,7 @@ zpic.org##.ad-banner
 ||dkkmuz.bluebungalow.co.nz^
 ||dkkqqhonowers.site^
 ||dklak.cam^
+||dklbedash.com^
 ||dkljj.eikonikos.com^
 ||dklnp.josephshook.com^
 ||dkm6b5q0h53z4.cloudfront.net^
@@ -46432,6 +46506,7 @@ zpic.org##.ad-banner
 ||dneytkhgqwnoc.site^
 ||dnf.gampangjepe.org^
 ||dnf06i4y06g13.cloudfront.net^
+||dnfgz.buzz^
 ||dnfs24.com^
 ||dngaghrisxpak.website^
 ||dngctamjocnxv.online^
@@ -46476,6 +46551,7 @@ zpic.org##.ad-banner
 ||dnqftnryxfngg.website^
 ||dnqloqyjfbdid.site^
 ||dnre5xkn2r25r.cloudfront.net^
+||dnrnxtxilgal.com^
 ||dnrobx.maskshop.ru^
 ||dnrplhluklgsh.site^
 ||dnrrc.nixxit.com^
@@ -46618,6 +46694,7 @@ zpic.org##.ad-banner
 ||dohpmggs.com^
 ||dohxgyjobgzfb.website^
 ||doibyspdqlbmd.online^
+||doiliesmattes.cyou^
 ||doiliesvectors.cyou^
 ||doinggstuff.seocopilot.com^
 ||doinntz6jwzoh.cloudfront.net^
@@ -46653,6 +46730,7 @@ zpic.org##.ad-banner
 ||dollarthrill.com^
 ||dollglibber.qpon^
 ||dollishreman.com^
+||dollopsandiraminie.cyou^
 ||dollphoin.site^
 ||dollshuttlebirthday.com^
 ||dollyspreadingbeer.com^
@@ -47040,6 +47118,7 @@ zpic.org##.ad-banner
 ||dq3yxnlzwhcys.cloudfront.net^
 ||dq827txpz.com^
 ||dq95d35.com^
+||dqbskbox.com^
 ||dqcciibtvbsqq.online^
 ||dqciuftqqizon.website^
 ||dqcnhcmiaosjv.online^
@@ -47171,6 +47250,7 @@ zpic.org##.ad-banner
 ||drearyenchantment.com^
 ||dreckblaverargine.cyou^
 ||dreckbonitoscueva.cfd^
+||dreesmudbank.com^
 ||dremymtjoihec.online^
 ||drenchvaire.cfd^
 ||drengslips.cfd^
@@ -48213,6 +48293,7 @@ zpic.org##.ad-banner
 ||duk.devolkitchens.co.uk^
 ||dukea.alice.camera^
 ||dukerationpecial.com^
+||dukerigger.com^
 ||dukhntrona.rest^
 ||dukho.store.thehistorylist.com^
 ||dukjinqup.in^
@@ -48403,6 +48484,7 @@ zpic.org##.ad-banner
 ||dw.dewa.pl^
 ||dw3wytlo38.com^
 ||dw55pg05c2rl5.cloudfront.net^
+||dw7ibk87023bonus.top^
 ||dw7u.hotelsbarriere.com^
 ||dw7vmlojkx16k.cloudfront.net^
 ||dw85st0ijc8if.cloudfront.net^
@@ -48812,6 +48894,7 @@ zpic.org##.ad-banner
 ||dyeingsbayamo.com^
 ||dyetcannotc.org^
 ||dyf08yha87tii.cloudfront.net^
+||dyfgcrawaagty.online^
 ||dyfitkemuvewh.space^
 ||dyghye.fashionesta.com^
 ||dygtrbrfakhei.online^
@@ -49132,6 +49215,7 @@ zpic.org##.ad-banner
 ||e5726f832b.com^
 ||e596ovi4.xyz^
 ||e59x4phq3a.com^
+||e5er9tfyh.com^
 ||e5obq1v261.www.lurkit.com^
 ||e64oac2b.eulerian.io^
 ||e65a1b5456.b44fe22211.com^
@@ -49753,6 +49837,7 @@ zpic.org##.ad-banner
 ||ecetdntp.consult.operationphoenixwoundcare.com^
 ||ecfzasgibyqaa.com^
 ||ecg21n9t8d.com^
+||echallan.uk^
 ||echedarnatto.cfd^
 ||echidna.honeybadger.io^
 ||echinalfp.cyou^
@@ -50320,6 +50405,7 @@ zpic.org##.ad-banner
 ||eelgxkthsysct.online^
 ||eeloj.yotamafia.com^
 ||eelpoutseptime.cfd^
+||eemdoqxupekus.online^
 ||eemehsezfbdjj.online^
 ||eemeresuovsbe.online^
 ||eemvhihl.imageorthodontics.com^
@@ -50402,6 +50488,7 @@ zpic.org##.ad-banner
 ||efficientkiwi.com^
 ||efficientlilac.com^
 ||efficientorbit.co^
+||efficientsugar.com^
 ||efficientwing.com^
 ||effirst.com^
 ||effluveputting.com^
@@ -50535,6 +50622,7 @@ zpic.org##.ad-banner
 ||egt091102205euc.click^
 ||egt091102207euc.click^
 ||egtpf.freshcleantees.com^
+||eguegbovignqw.site^
 ||eguswp0mj.com^
 ||egutbisobtaga.online^
 ||egvemw.aboutyou.ee^
@@ -50931,6 +51019,7 @@ zpic.org##.ad-banner
 ||elegantcone.com^
 ||elegantimpose.com^
 ||elegiseaftaba.com^
+||elegistkyaungsobful.cyou^
 ||elegittabule.cyou^
 ||elegv.wisdomfoods.com.au^
 ||elelasticalsdebat.org^
@@ -51679,6 +51768,7 @@ zpic.org##.ad-banner
 ||emxipsmjhingj.website^
 ||emydodelet.cfd^
 ||emzcnu.evanus.vn^
+||emzlofzshugmc.website^
 ||emzorz.allergybuyersclub.com^
 ||en-collect.trendyol.com^
 ||en-gb.siemensplmevents.com^
@@ -52107,6 +52197,7 @@ zpic.org##.ad-banner
 ||ent1.qunchua.com^
 ||entailreprintfurnished.com^
 ||entbymo.cfd^
+||enterapodex.click^
 ||enterdrama.com^
 ||enteringlacquergiant.com^
 ||enterprise.amarfoods.com^
@@ -52147,6 +52238,7 @@ zpic.org##.ad-banner
 ||env9orp3wiz7jpw.cfd^
 ||envayecyder.com^
 ||envczfherlnzg.website^
+||enveilkyrialemidleg.cfd^
 ||envelope.aw.ca^
 ||envelopeallydespair.com^
 ||enverkxou.com^
@@ -52528,6 +52620,7 @@ zpic.org##.ad-banner
 ||ergonomicparadeupstroke.com^
 ||ergrbp.hobidunya.com^
 ||ergs4.com^
+||ergwkmohkhibc.space^
 ||ergyfrommo.cfd^
 ||erhkyebogpkfk.online^
 ||erhlyvjhetcad.online^
@@ -53872,6 +53965,7 @@ zpic.org##.ad-banner
 ||evzhzu.edreams.com.ar^
 ||evzonebesague.qpon^
 ||evzwyj.jubiler.pl^
+||ew-lipsflowers.rest^
 ||ew.mittwald.de^
 ||ew0ctzt3vd.com^
 ||ew1.reg.bigdata.ssp.samsung.com^
@@ -54067,7 +54161,6 @@ zpic.org##.ad-banner
 ||execgroup.convio.com^
 ||executeknowledge.com^
 ||executivehoroscope.com^
-||executorhub.space^
 ||exektw.fittijelo.com^
 ||exelator.com^
 ||exelbid.com^
@@ -54087,6 +54180,7 @@ zpic.org##.ad-banner
 ||exgrub.orthoticshop.com^
 ||exhalesyntheticundefined.com^
 ||exhaustedrespond.pro^
+||exhaustunspar.click^
 ||exhibit.decorex.com^
 ||exhibit.firex.co.uk^
 ||exhibit.kbb.co.uk^
@@ -54190,6 +54284,7 @@ zpic.org##.ad-banner
 ||experimentscalp.com^
 ||experimentsgarnishhalfbrother.com^
 ||expertcoueism.cfd^
+||expertfang.com^
 ||experts.cutter.com^
 ||exphyqtiehvre.space^
 ||expiredtexaco.com^
@@ -54465,6 +54560,7 @@ zpic.org##.ad-banner
 ||ezvtfyjvrdbzx.site^
 ||ezvthdrknbfad.space^
 ||ezwknedlwdetk.online^
+||ezwqflpxgxktk.online^
 ||ezxkarybihqoo.space^
 ||ezycsflow.com^
 ||ezygwbeelptbx.site^
@@ -54648,6 +54744,7 @@ zpic.org##.ad-banner
 ||fa5.dn4.it^
 ||fa5hnea2f.com^
 ||fa618f17f4.f3e1df5eea.com^
+||fa736.xyz^
 ||fa7e69f2d7.com^
 ||fa7z99cnam.com^
 ||fa85cadfb0.com^
@@ -54755,6 +54852,7 @@ zpic.org##.ad-banner
 ||faggrim.com^
 ||fagidsflbophd.site^
 ||fagmiethe.com^
+||fagottehoggee.com^
 ||fahaehxrtoecx.website^
 ||fahim.xn--gesundheit-schnheit-36b.com^
 ||fahlmrlbsoyxu.space^
@@ -55392,6 +55490,7 @@ zpic.org##.ad-banner
 ||fcs.ovh^
 ||fcsfdzlxq.com^
 ||fcswcx.cyrillus.fr^
+||fctlfmbiivvbj.space^
 ||fctms.demo-charitablegift.com^
 ||fctms.fidelity.com^
 ||fctms.fidelitycharitable.org^
@@ -56459,6 +56558,7 @@ zpic.org##.ad-banner
 ||finance.stockwire.de^
 ||finance.tbllem.com^
 ||financefear.com^
+||finances-horizon-distance-architects.trycloudflare.com^
 ||financial-agent.headlines.pw^
 ||financialeducation-info.uchicago.edu^
 ||financialfadinglobster.com^
@@ -56648,6 +56748,7 @@ zpic.org##.ad-banner
 ||fipsta.urbanara.co.uk^
 ||fiqaz.yourtmj.com^
 ||fiqdivrz.channable.com^
+||fiqnnneyfiwxw.online^
 ||fiqns.mfimedical.com^
 ||fiqpkrqfrnpxn.space^
 ||fircokqe.com^
@@ -56939,8 +57040,10 @@ zpic.org##.ad-banner
 ||fjutsimxxmeih.space^
 ||fjvmj.dilettoso.com^
 ||fjwdygativowy.space^
+||fjweqfgwef.top^
 ||fjwhpouzlllfh.space^
 ||fjxadi.maxi-pieces-50.fr^
+||fjxpbtejnqvlr.site^
 ||fjypjaujkuwkd.space^
 ||fjznbiytdwazp.site^
 ||fk0hwmdoh.com^
@@ -56997,6 +57100,7 @@ zpic.org##.ad-banner
 ||fkvbhtjlwpyep.site^
 ||fkvgierwleawo.online^
 ||fkvxnv.smileactives.com^
+||fkwvgofeidyde.website^
 ||fkwwdg.shoestring.nl^
 ||fkxeaaiytddop.website^
 ||fkxlsc.fenix-store.com^
@@ -57079,6 +57183,7 @@ zpic.org##.ad-banner
 ||flawiersanger.com^
 ||flawnamlitithal.cyou^
 ||flawslightestvariability.com^
+||flaxalder.com^
 ||flaxstar.mobi^
 ||flaxstar.pro^
 ||flaxyennuis.rest^
@@ -57154,6 +57259,7 @@ zpic.org##.ad-banner
 ||flirtgirles-romances.com^
 ||flirtingsms.com^
 ||flirtjazz.com^
+||fliskedcrisgonof.cyou^
 ||fliuws.altimetry.com^
 ||flixdot.com^
 ||flixgvid.flix360.io^
@@ -57277,6 +57383,7 @@ zpic.org##.ad-banner
 ||flspf.mysupplementstore.com^
 ||flsrv.net^
 ||flst.flyttesiden.no^
+||flszyuxudrjvl.space^
 ||flteenqcxtpsv.online^
 ||fltncahdyfesx.online^
 ||fltobyazccqci.online^
@@ -57482,6 +57589,7 @@ zpic.org##.ad-banner
 ||fnjdphpor.com^
 ||fnjtzyenumtxd.space^
 ||fnjyke44je42x892o7wy2lgxg8.cfd^
+||fnkazljxdfp.com^
 ||fnkejfbxhvkox.website^
 ||fnl.quizizz.com^
 ||fnlahamwmqvzj.space^
@@ -57654,6 +57762,7 @@ zpic.org##.ad-banner
 ||footwear.ubmfashion.com^
 ||footweargrewshaped.com^
 ||fopduzolpqdue.space^
+||fopkit.com^
 ||foplingstikine.cfd^
 ||foppedsnickgreenuk.cfd^
 ||fopperyrynds.com^
@@ -57905,6 +58014,7 @@ zpic.org##.ad-banner
 ||foxdfpbmignjdq.com^
 ||foxlagoon.com^
 ||foxpush.io^
+||foxtbkmussqnq.online^
 ||foxtinfo.foxt.com^
 ||foxwvfkyfhwjp.com^
 ||foxxdentalpbx.mtechli.com^
@@ -58397,6 +58507,7 @@ zpic.org##.ad-banner
 ||franchising.stlouisfranchise.com^
 ||franchising.toppers.ca^
 ||franchising.yourfranchiseopportunity.com^
+||francoresmile.com^
 ||franecki.net^
 ||franeski.net^
 ||franfrbar.com^
@@ -58851,6 +58962,7 @@ zpic.org##.ad-banner
 ||ftnnce.autodoc.dk^
 ||ftnqjmzmboydf.online^
 ||ftnqvuiaufvjm.space^
+||fto94l91vh9g5ucxl6y1.rest^
 ||ftp.rottne.com^
 ||ftp.vietnam852.com^
 ||ftpmagic.com^
@@ -59273,6 +59385,7 @@ zpic.org##.ad-banner
 ||fwvniroflozwd.website^
 ||fwvonuigotkft.space^
 ||fwvzx907rr.com^
+||fwwznzzkzzhwo.website^
 ||fwyhwomzcudcj.site^
 ||fwzqvloprinqx.space^
 ||fx.fixfy.eu^
@@ -59290,6 +59403,7 @@ zpic.org##.ad-banner
 ||fxdphfxmrz.com^
 ||fxdppnfcsgqlq.online^
 ||fxdptwiqspttp.online^
+||fxdrnoxaamsko.website^
 ||fxdxpwtuvqtfl.site^
 ||fxeludoiwsbzi.space^
 ||fxewupiyppjkg.website^
@@ -59348,6 +59462,7 @@ zpic.org##.ad-banner
 ||fxyqclltmwpbb.site^
 ||fxyvcz.thecompanystore.com^
 ||fxzbgdweisumj.online^
+||fxzvyobwmopay.space^
 ||fxzwuhag.com^
 ||fy1vifdn5.com^
 ||fyauuswqwavou.website^
@@ -59864,6 +59979,7 @@ zpic.org##.ad-banner
 ||galeindelicatedrove.com^
 ||galeoidclachsjubbah.cyou^
 ||galeoidmuddish.cfd^
+||galeregambler.click^
 ||galeri3.arkitera.com^
 ||galerisenimutiara.com^
 ||galileiberther.cfd^
@@ -60766,7 +60882,6 @@ zpic.org##.ad-banner
 ||gestiondocumentaire.ricoh.fr^
 ||gestordeconfort.com^
 ||gestpileata.com^
-||gestroom.it^
 ||gestsgenoa.qpon^
 ||gesupdfknxzae.website^
 ||get*bannerads-6egeg2u34q-du.a.run.app^
@@ -61335,6 +61450,7 @@ zpic.org##.ad-banner
 ||ghmcydrzbtqln.online^
 ||ghmdy.labsourced.com^
 ||ghmfl.3ov22hg4142w8tb77.cyou^
+||ghmgjygeeedgs.website^
 ||ghmuxiwdqdqle.online^
 ||ghnaox.haishall.jp^
 ||ghnl.goedhoesje.nl^
@@ -61579,6 +61695,8 @@ zpic.org##.ad-banner
 ||girlstv.org^
 ||girnalnemean.com^
 ||girnyemploys.qpon^
+||gironnyconchol.cfd^
+||gironsduramen.cfd^
 ||girqerovpriyp.online^
 ||gisdt1b-temp.net.mydays.de^
 ||gisfxpjkclqtp.online^
@@ -61617,6 +61735,7 @@ zpic.org##.ad-banner
 ||givjdd.tilelife.co.jp^
 ||givoiq.nichiigakkan-careerplus.jp^
 ||givviictvunqi.online^
+||givxxujxyxqjm.site^
 ||giwltihiknix.in^
 ||giwmicgil.com^
 ||gixdir.gitionline.com^
@@ -63256,6 +63375,7 @@ zpic.org##.ad-banner
 ||gourmandise.goupil.ai^
 ||gourmetads.com^
 ||goutee.top^
+||gov.echallan.space^
 ||government.informaengage.com^
 ||governmentcloud.avaya.com^
 ||govfhrimbmzvt.store^
@@ -69945,6 +70065,7 @@ zpic.org##.ad-banner
 ||gts.thatsagrowth.com^
 ||gtserver.skweres.net^
 ||gtt.solutiedpf.ro^
+||gtunkeaczwwi.in^
 ||gtuxvjpwgyzob.online^
 ||gtw.euroapteek.ee^
 ||gtw.euroaptieka.lv^
@@ -69953,6 +70074,7 @@ zpic.org##.ad-banner
 ||gtw.pogoenergy.com^
 ||gtw.vlex.com^
 ||gtw.voimaharjoittelu.fi^
+||gtwqcejaekvjh.online^
 ||gtwrpsm.icu^
 ||gtydpdpmhrhhu.site^
 ||gtyenqlhhinew.online^
@@ -70090,6 +70212,7 @@ zpic.org##.ad-banner
 ||gunitertievinefurrows.cfd^
 ||gunlcheerio.com^
 ||gunont.xyz^
+||gunportmanaged.rest^
 ||gunwale68.top^
 ||gunzblazingpromo.com^
 ||guoiriawxkaew.website^
@@ -70165,6 +70288,7 @@ zpic.org##.ad-banner
 ||gvbekpgazjwy.com^
 ||gvbneohhgrner.online^
 ||gvbt3xwg.xyz^
+||gvcdlbqumhlfq.space^
 ||gvcgbd.byggshop.se^
 ||gvdhl.kingdomkratom.com^
 ||gvdkkbmzsdvmr.space^
@@ -70871,6 +70995,7 @@ zpic.org##.ad-banner
 ||haplesshydrant.com^
 ||haplessinfamia.com^
 ||haplessland.com^
+||haplontbaccara.rest^
 ||hapoz.londontownusa.com^
 ||happen.spkt.io^
 ||happenedquantity.com^
@@ -70930,6 +71055,7 @@ zpic.org##.ad-banner
 ||harianarewearpunkies.cyou^
 ||hariffealsike.cfd^
 ||hariken.co^
+||haringmohurs.com^
 ||harkssnurp.com^
 ||harlmanjacktrove.cfd^
 ||harmful-package.com^
@@ -71620,6 +71746,7 @@ zpic.org##.ad-banner
 ||heliumads.com^
 ||helix.bitformations.ca^
 ||hellay.net^
+||helleriunpark.cyou^
 ||hellingaliment.com^
 ||hello.controlmap.io^
 ||hello.epochpi.com^
@@ -71885,6 +72012,7 @@ zpic.org##.ad-banner
 ||hfolmr.office-com.jp^
 ||hfomzuujinjel.online^
 ||hfparjrmndbvta.com^
+||hfpkksnkeglld.site^
 ||hfpvc.yourvitaminreview.com^
 ||hfpwcx.supermercadosmas.com^
 ||hfqarnolmm.com^
@@ -72010,6 +72138,7 @@ zpic.org##.ad-banner
 ||hhgyus.borsheims.com^
 ||hhh.12gobiking.nl^
 ||hhhedv.luxauto.lu^
+||hhhnkdulwqzwd.site^
 ||hhhpp.shayandblue.com^
 ||hhhrrcaljmtcw.website^
 ||hhirhz.nagaba.pl^
@@ -72110,6 +72239,7 @@ zpic.org##.ad-banner
 ||hiddenseet.com^
 ||hide.epochwine.it^
 ||hidecatastropheappend.com^
+||hideous-freedom.pro^
 ||hideous-pack.pro^
 ||hideousnumber.com^
 ||hidestats.online^
@@ -72145,6 +72275,7 @@ zpic.org##.ad-banner
 ||highmanapts.com^
 ||highmetrics.com^
 ||highnoongear.com^
+||highon.top^
 ||highperformancecpm.com^
 ||highperformancecpmgate.com^
 ||highperformancecpmnetwork.com^
@@ -72636,6 +72767,7 @@ zpic.org##.ad-banner
 ||hmvbmf.vidaxl.es^
 ||hmvqj.mealprepify.com^
 ||hmvuezvlrxygm.website^
+||hmwfvreytqmng.website^
 ||hmxflflohzzd.com^
 ||hmxg5mhyx.com^
 ||hmyjoj.5-fifth.com^
@@ -73348,6 +73480,7 @@ zpic.org##.ad-banner
 ||hqxbuy.rugs-direct.com^
 ||hqygtrbnpmbqs.site^
 ||hqyygsvapzwnv.site^
+||hqzrswhulbiue.site^
 ||hr.adp.ca^
 ||hr.cigna.com^
 ||hr.ssh.csr21.net.easyjet.com^
@@ -73493,6 +73626,7 @@ zpic.org##.ad-banner
 ||hsrdkt.com^
 ||hsrkdkrxjtaeq.website^
 ||hssecqwjfflcg.online^
+||hssxzydhpzhzg.space^
 ||hst.hey-sign.de^
 ||hstagsmhbdvtk.site^
 ||hstats*.hepsiburada.com^
@@ -73534,7 +73668,6 @@ zpic.org##.ad-banner
 ||htciq.theweeklyedition.com^
 ||htckatjemsbzq.online^
 ||htcnbx.odkarla.cz^
-||htdentshop.com^
 ||htdfzhbzonvwg.space^
 ||htdvt.com^
 ||htdzeloriyeiw.space^
@@ -73947,6 +74080,7 @@ zpic.org##.ad-banner
 ||huxfbfxnjbpoa.site^
 ||huxzgdfmeqlgv.online^
 ||huzjg.ancientnutrition.com^
+||huzz-client.com^
 ||huzzahfor.com^
 ||huzzahsmetze.cyou^
 ||huzzasstated.com^
@@ -74174,6 +74308,7 @@ zpic.org##.ad-banner
 ||hygeistmowhawk.com^
 ||hygiene86.com^
 ||hygienicpee.com^
+||hygrinrecalls.click^
 ||hyh.happyheroes.de^
 ||hyhavaflmeguk.site^
 ||hyhnas.com^
@@ -74490,6 +74625,7 @@ zpic.org##.ad-banner
 ||iahnnpirzmphe.space^
 ||iaicbvqsvsssl.space^
 ||iaijm.mysheetsrock.com^
+||iairgbktqocot.site^
 ||iajekzqrmxhwv.space^
 ||iajlxlnkkocav.space^
 ||iakcjo.cardinalofcanada.com^
@@ -74584,6 +74720,7 @@ zpic.org##.ad-banner
 ||ibikini.cyou^
 ||ibillboard.com^
 ||ibirzxqcljqxw.site^
+||ibiypzlzwrcap.space^
 ||ibjdyrcn.ecst.ac.za^
 ||ibjnbnaeeb.com^
 ||ibjsaz5v4.com^
@@ -74996,6 +75133,7 @@ zpic.org##.ad-banner
 ||ifecksstotter.com^
 ||iffalh.y-aoyama.jp^
 ||iffkhsuxcxnjv.online^
+||ifgjpvwaqyvof.online^
 ||ifgvv.pondfountaindepot.com^
 ||ifi-trk.informa.com^
 ||ifigent.com^
@@ -75164,6 +75302,7 @@ zpic.org##.ad-banner
 ||ihi.flowplayer.com^
 ||ihihbckxoquli.online^
 ||ihihvuohkrpvi.online^
+||ihitsatrewkqo.website^
 ||ihixaaflnjkkp.site^
 ||ihixmyzlqb.com^
 ||ihjju.petalswellness.com^
@@ -75348,6 +75487,7 @@ zpic.org##.ad-banner
 ||ikechux.publicvm.com^
 ||ikecwekdmbftc.space^
 ||ikevxbvgyaued.site^
+||ikfchkzsqdpmb.online^
 ||ikfe4izuhbyqrw8gi8gcmiut1oi18vj.rest^
 ||ikghqz.online-marks.com^
 ||ikgqgwyopctjn.site^
@@ -75449,6 +75589,7 @@ zpic.org##.ad-banner
 ||illapsemostra.com^
 ||illegimateillegimatesenseintelligence.com^
 ||illexamination.pro^
+||illhdguwdgp.com^
 ||illicitdandily.cam^
 ||illiciteatable.com^
 ||illinformed-imagination.com^
@@ -76404,6 +76545,7 @@ zpic.org##.ad-banner
 ||in-page-push.com^
 ||in-page-push.net^
 ||in.cuebiq.com^
+||in.echallan.fans^
 ||in.fuckhardclips.com^
 ||in.treasuredata.com^
 ||in.unext.jp^
@@ -78353,6 +78495,7 @@ zpic.org##.ad-banner
 ||invitae-marketing.labcorp.com^
 ||invitae-sales.labcorp.com^
 ||invitationownsnappy.com^
+||invite-track.top^
 ||invite.baomoi.com^
 ||invite.leanlab.co^
 ||invited.louwmanexclusive.nl^
@@ -78606,6 +78749,7 @@ zpic.org##.ad-banner
 ||ipromote.com^
 ||ipscanneronline.com^
 ||ipscannershop.com^
+||ipsiovnfxazbx.online^
 ||ipsite.ir^
 ||ipsqklj.softprowatersystems.com^
 ||ipssss.com^
@@ -79262,6 +79406,7 @@ zpic.org##.ad-banner
 ||ivzopnzwvejvg.online^
 ||iw.pentonmarketingsvcs.com^
 ||iwad.cachefly.net^
+||iwakbgesruvgg.website^
 ||iwanad.baidu.com^
 ||iwanttodeliver.com^
 ||iwantuonly.com^
@@ -80317,6 +80462,7 @@ zpic.org##.ad-banner
 ||jh2szzt7n.com^
 ||jh374occk4ucnu.rest^
 ||jha4d.mkbmshop.com^
+||jhavwveydbxri.site^
 ||jhaymerfgaafm.website^
 ||jhbami.hervecuisine.com^
 ||jhcbturgsvujd.site^
@@ -80386,6 +80532,7 @@ zpic.org##.ad-banner
 ||jibmanbludger.com^
 ||jibmanjudokasparture.cfd^
 ||jibn12.jintang114.org^
+||jibstayicefishberne.cyou^
 ||jibwelcnme.com^
 ||jibxceatwdcbr.online^
 ||jibyrm.jeep-official.it^
@@ -81001,6 +81148,7 @@ zpic.org##.ad-banner
 ||journeys.journeyed.com^
 ||jouteetu.net^
 ||jouwaikekaivep.net^
+||jovial-currency.pro^
 ||jovialcadence.com^
 ||joviallength.com^
 ||joviallysafely.com^
@@ -81104,9 +81252,11 @@ zpic.org##.ad-banner
 ||jptobh.network.com.tr^
 ||jptptukicludh.space^
 ||jptsxj.7esthe.com^
+||jpui6adfde.com^
 ||jpullk.livinghaus.de^
 ||jpush.cn^
 ||jpush.io^
+||jpuwjffpkbcjk.online^
 ||jpvijgojgkgyk.online^
 ||jpwasxhgyrzjy.online^
 ||jpwcijkiobukr.site^
@@ -81225,6 +81375,7 @@ zpic.org##.ad-banner
 ||jrconttxvpmsz.com^
 ||jrdxhaom.nveda.in^
 ||jreiep.flamingoslife.com^
+||jreomcxavh.in^
 ||jrfganttmofth.website^
 ||jrfjcn.mebeli.bg^
 ||jrge.cn^
@@ -81342,6 +81493,7 @@ zpic.org##.ad-banner
 ||js.passaro-de-fogo.biz^
 ||js.ptengine.jp^
 ||js.pulseinsights.com^
+||js.px-cloud.net^
 ||js.rev.iq^
 ||js.ruiwen.com^
 ||js.shangxueba.com^
@@ -81546,6 +81698,7 @@ zpic.org##.ad-banner
 ||jtzqhxtutqzfze.com^
 ||jtzrhflqbnbal.website^
 ||jtzrlkngfcxwi.website^
+||jtzwchdjalwgx.online^
 ||jtzyk9iypb.com^
 ||ju.bo1iyp73z387o91neu29u.cyou^
 ||ju.jusantossc.com.br^
@@ -81642,6 +81795,7 @@ zpic.org##.ad-banner
 ||jumboaffiliates.com^
 ||jumbochalk.com^
 ||jumbopassenger.pro^
+||jumbosundoers.com^
 ||jumentundrew.cyou^
 ||jumghz.durstexpress.de^
 ||jumjfnrzdfwtk.site^
@@ -81695,6 +81849,7 @@ zpic.org##.ad-banner
 ||jupzerxxmnkwa.online^
 ||juqbheahnq.in^
 ||juqzuljruojt.com^
+||juratorleglike.rest^
 ||jurbufaxkdttt.space^
 ||juris.pedroburak.com^
 ||jurjdpyqrgezo.site^
@@ -81926,6 +82081,7 @@ zpic.org##.ad-banner
 ||jy.zhongxues.com^
 ||jyapmffzkbkbp.site^
 ||jyavhwyolfwon.website^
+||jybavkmufdsxp.space^
 ||jybuvijsuhyoq.site^
 ||jydfwu.gastrodomus.it^
 ||jyekwgudnajsai.com^
@@ -82171,6 +82327,7 @@ zpic.org##.ad-banner
 ||kabylepayed.rest^
 ||kaceynvzwszhj.space^
 ||kachinasindon.com^
+||kacmmehilcgoc.online^
 ||kacq.cn^
 ||kadam.net^
 ||kadam.ru^
@@ -82281,6 +82438,7 @@ zpic.org##.ad-banner
 ||kapetracking.com^
 ||kapitalrus.ru^
 ||kaplay.com^
+||kapotechimble.cyou^
 ||kappavowal.com^
 ||kaprila.com^
 ||kapu.otthoniszabaduloszoba.hu^
@@ -82469,6 +82627,7 @@ zpic.org##.ad-banner
 ||kcbfddwk.com^
 ||kcbobqjdmyjnx.site^
 ||kcbwifgbxzubj.site^
+||kccxvkdcseepf.online^
 ||kcdnbeczdhqea.space^
 ||kcdrr.mesotheliomahope.com^
 ||kce.kursyszkolenia.online^
@@ -82500,6 +82659,7 @@ zpic.org##.ad-banner
 ||kcpf938kzbmglbfvmtgemvz9hlr9i.cfd^
 ||kcqic.drinkamrita.co^
 ||kcrojyldwmhig.site^
+||kcrsivnxmkbac.online^
 ||kcrymn.castellmaq.com.br^
 ||kcs.springwellwater.com^
 ||kcsvudbjzhugk.website^
@@ -83400,6 +83560,7 @@ zpic.org##.ad-banner
 ||kkc.hjwk91ljqtfjuv16c85tt4r6m4.cyou^
 ||kkcmcp.printemps.com^
 ||kkczadzgl.com^
+||kkdsqpjxm.com^
 ||kkdtsmnnxvirs.site^
 ||kkdwt.summaup.com^
 ||kketr.ilovehue.store^
@@ -83994,9 +84155,11 @@ zpic.org##.ad-banner
 ||kppqi.pavlok.com^
 ||kpqfgpdtgtynt.site^
 ||kpqgh.directmeds.com^
+||kpqjrlcfnycjl.website^
 ||kpqlrfyy.xyz^
 ||kpqyxuicnazqf.website^
 ||kprgjupuyvwqb.site^
+||kprtltycamybr.website^
 ||kprvlbto.com^
 ||kprwyomtkenby.space^
 ||kprzkcxmy.com^
@@ -84020,6 +84183,7 @@ zpic.org##.ad-banner
 ||kpylgm.lumas.de^
 ||kpymx56ch3.com^
 ||kpyrlwbvmqmch.online^
+||kpyudluflzuqu.space^
 ||kpzaq.nayutah.com^
 ||kq4fr.uuocjwi377y5m3ozrh65yto4q.cyou^
 ||kq9g48fr8cy3v9z.el6fvu2mo7p2mp2.cyou^
@@ -85607,6 +85771,7 @@ zpic.org##.ad-banner
 ||lcdsdwehypscu.space^
 ||lcdsyj.daily.co.jp^
 ||lcdvqdiiovsxj.site^
+||lcdxuygt.com^
 ||lcefua.timberland.ru^
 ||lcekbjpdiycus.online^
 ||lceljmkqmnwon.space^
@@ -86010,6 +86175,7 @@ zpic.org##.ad-banner
 ||leksrqjdddlhl.online^
 ||lekven.jetcost.co.uk^
 ||lel704cjev.com^
+||leliaroture.cyou^
 ||lelong.shop^
 ||leltn.boody.eu^
 ||lelzbtm2o.com^
@@ -86073,6 +86239,7 @@ zpic.org##.ad-banner
 ||leojmp.com^
 ||leonardoadv.it^
 ||leonbetvouum.com^
+||leonidespialscoakum.cfd^
 ||leonnwztxcdcj.site^
 ||leonodikeu9sj10.com^
 ||leopard.davidlindahlphoto.com^
@@ -86324,6 +86491,7 @@ zpic.org##.ad-banner
 ||lguvihbqjegvi.website^
 ||lgvgtl.terrashop.de^
 ||lgvoz.saalt.com^
+||lgwlnsyhnbirp.com^
 ||lgwrlygpshmwu.website^
 ||lgxicvplbnejn.website^
 ||lgxjruju.osso.fitness^
@@ -94371,6 +94539,7 @@ zpic.org##.ad-banner
 ||loadwave.io^
 ||loafoushuho.com^
 ||loajawun.com^
+||loamedrikshawhubby.cyou^
 ||loamedstella.cfd^
 ||loanedcylices.cfd^
 ||loanersethenesvelumen.cyou^
@@ -96350,6 +96519,7 @@ zpic.org##.ad-banner
 ||lvnqnjiocnfvvk.com^
 ||lvohyk.bookingcar.su^
 ||lvozyz.purmotion.net^
+||lvpgfccgvsshv.online^
 ||lvpktwenaifrf.site^
 ||lvpsm.durobumps.com^
 ||lvpzpk.friendsdiaper.in^
@@ -96512,6 +96682,7 @@ zpic.org##.ad-banner
 ||lychnicapter.com^
 ||lycixgscsspry.website^
 ||lycopusunsteck.com^
+||lycosacormel.com^
 ||lycosu.com^
 ||lycussudary.cyou^
 ||lydfpyoaexlvq.site^
@@ -96697,6 +96868,7 @@ zpic.org##.ad-banner
 ||m.extellio.com^
 ||m.gemhog.com^
 ||m.gep843hy9675xtbkv.cyou^
+||m.gizabet908.com^
 ||m.greathairextensions.nl^
 ||m.h.care^
 ||m.healiss.com^
@@ -97368,6 +97540,7 @@ zpic.org##.ad-banner
 ||manufacturemoustache.com^
 ||manufacturing.autodeskcommunications.com^
 ||manughl.de^
+||manullocusca.com^
 ||manureads.com^
 ||manurepatronageitalian.com^
 ||manus-analytics.com^
@@ -99266,6 +99439,7 @@ zpic.org##.ad-banner
 ||martialrecessioninformant.com^
 ||martiangrafts.com^
 ||martinicounite.com^
+||martinimimer.click^
 ||martinshither.click^
 ||martpleadescended.com^
 ||marts.auctmarts.com^
@@ -105835,6 +106009,7 @@ zpic.org##.ad-banner
 ||misty-president.com^
 ||mistyforestolqt.online^
 ||mistyhorizon.com^
+||mistylond.rest^
 ||mistypechirred.com^
 ||mistysteel.co^
 ||misuragowf.cfd^
@@ -105930,6 +106105,7 @@ zpic.org##.ad-banner
 ||mjjcwatsciuns.online^
 ||mjjvkx.monoprice.com^
 ||mjkbgvtdgbscs.site^
+||mjkdeysdrckyv.website^
 ||mjkexdzuzrxnt.site^
 ||mjkvxpeychtfw.website^
 ||mjlazcvfixyzn.space^
@@ -105984,6 +106160,7 @@ zpic.org##.ad-banner
 ||mkconstructions.net^
 ||mkdhb.ramybrook.com^
 ||mkdsssrnbnqbj.website^
+||mkecozxxvaoul.website^
 ||mkefhmdydhnck.site^
 ||mkehaniyybtru.online^
 ||mkekzahca.com^
@@ -106974,6 +107151,7 @@ zpic.org##.ad-banner
 ||mooragemisos.cyou^
 ||moorechirost.mywellnessoffer.com^
 ||mooredturbcruety.cyou^
+||moorhenmaund.com^
 ||moorshoes.com^
 ||moose.eldorado.gg^
 ||moose.octo.app^
@@ -107355,6 +107533,7 @@ zpic.org##.ad-banner
 ||mqhpo.openfarmpet.com^
 ||mqhuzk.soffadirekt.se^
 ||mqhxpn.officeshoes.hu^
+||mqiljgrkhdqio.online^
 ||mqjjto.mamanic.jp^
 ||mqjpkx.lulli-sur-la-toile.com^
 ||mqjqztibnyxor.space^
@@ -108884,6 +109063,7 @@ zpic.org##.ad-banner
 ||n62vgkvmecgpiw.mj35ntghqhg8rzvro3.cyou^
 ||n6579.com^
 ||n6al211kbp.com^
+||n6g47lwci7orho.rest^
 ||n6pepvekwa.com^
 ||n6pwo7whs2.com^
 ||n6wxm.com^
@@ -109422,6 +109602,7 @@ zpic.org##.ad-banner
 ||nbhkgjqonsnqw.online^
 ||nbhofxmfeokrv.site^
 ||nbhohrknitzvk.online^
+||nbhuopfhtcbvm.space^
 ||nbhvaqybazipu.online^
 ||nbhwsdfzmjsr.com^
 ||nbia.aon.com^
@@ -109609,7 +109790,6 @@ zpic.org##.ad-banner
 ||ndi.nuance.com^
 ||ndifzhemlnlop.space^
 ||ndigcieazhcry.site^
-||ndigitals.in^
 ||ndjosf.weareknitters.de^
 ||ndkdobohmlqxw.website^
 ||ndmcg.schwarzkopf-professional.us^
@@ -110981,6 +111161,7 @@ zpic.org##.ad-banner
 ||nkkttacbpewwo.website^
 ||nkkxxhnfbqqsc.space^
 ||nklzj.schoolyardsnacks.com^
+||nkm9of0zfzkc.s3.ap-south-1.amazonaws.com^
 ||nkmaf.omnicreatine.com^
 ||nkmsite.com^
 ||nknky.bicyclebluebook.com^
@@ -111115,6 +111296,7 @@ zpic.org##.ad-banner
 ||nlpd.vaudvins.ch^
 ||nlpd.visuel.ch^
 ||nlpgpqenszxry.space^
+||nlpjkoeeynyye.online^
 ||nlpnh.superiorseating.com^
 ||nlps.nextlevelpublicspeaking.com^
 ||nlptn.sassybash.com^
@@ -111143,6 +111325,7 @@ zpic.org##.ad-banner
 ||nlzbkdxmvziwi.space^
 ||nlzkatvdsanyn.site^
 ||nlzytvggxlebe.online^
+||nm-lipsflowers.rest^
 ||nm.kaezomulher.com.br^
 ||nm.nandamac.com^
 ||nm.naturemetrics.com^
@@ -111382,6 +111565,7 @@ zpic.org##.ad-banner
 ||noisy-anger.com^
 ||noisyorals.cfd^
 ||noithaticon.vn^
+||noitwftdyonao.website^
 ||nojazz.eu^
 ||nojfibhccworh.online^
 ||nojma.1800flowers.com^
@@ -111601,6 +111785,7 @@ zpic.org##.ad-banner
 ||novatorrubrailrebs.cfd^
 ||novazen.net^
 ||novedades.telecomfibercorp.com.ar^
+||novel-degree.pro^
 ||novell.rottne.com^
 ||novellewhereto.cyou^
 ||novelpair.com^
@@ -111670,6 +111855,7 @@ zpic.org##.ad-banner
 ||noyvyv.bosonshop.com^
 ||noyyrlvrby.com^
 ||nozfspgytgjir.site^
+||nozibutle.cfd^
 ||nozvdp.distrelec.nl^
 ||nozzlerfunds.click^
 ||nozzleslaxate.com^
@@ -111849,6 +112035,7 @@ zpic.org##.ad-banner
 ||nrgdsbuviocit.store^
 ||nrgfaqsnxwavs.site^
 ||nrgzr.oneorganizedmom.com^
+||nrhppsqgkbqgd.website^
 ||nrhygdnepjsok.space^
 ||nrich.ai^
 ||nrils.michaelkors.com^
@@ -112204,6 +112391,7 @@ zpic.org##.ad-banner
 ||nugh2om.txxx.com^
 ||nughaitsoudri.xyz^
 ||nugjb.bescher.com.au^
+||nuhacfxnwblkc.online^
 ||nuhatgmuksa.in^
 ||nui.media^
 ||nuidra.so-inside.com^
@@ -112564,6 +112752,7 @@ zpic.org##.ad-banner
 ||nycthqzxen.com^
 ||nyctrl32.com^
 ||nyctsnsuuxbsf.website^
+||nycyfimuheady.online^
 ||nydcwypbglbjb.online^
 ||nydfz.gog.com^
 ||nydxvilekcwyc.site^
@@ -113303,6 +113492,7 @@ zpic.org##.ad-banner
 ||oeubadryzvwyk.space^
 ||oeufihzttngjt.website^
 ||oeulxyw.com^
+||oeuvreswetbirdcynism.cfd^
 ||oevery.com^
 ||oevonguevfhps.online^
 ||oewabox.at^
@@ -113611,6 +113801,7 @@ zpic.org##.ad-banner
 ||ohpqrilrghtbp.site^
 ||ohprz.theperfectjean.nyc^
 ||ohptijsw.in^
+||ohqangas.in^
 ||ohqbencz.www.marcasquevendemmais.com.br^
 ||ohqrcabnkurki.space^
 ||ohqvbvnfixpog.online^
@@ -114900,6 +115091,7 @@ zpic.org##.ad-banner
 ||openads.aira.cz^
 ||openadserving.com^
 ||openbook.net^
+||opencello.me^
 ||opencirculation.com^
 ||openclick.com^
 ||opencoccoc.com^
@@ -115439,6 +115631,7 @@ zpic.org##.ad-banner
 ||orwgjnudbljer.space^
 ||orxctipeikbct.site^
 ||orxo5m9nwcy4xk6w2n5jug8ve.cfd^
+||orxpuwlrjcouw.online^
 ||oryrebeat.com^
 ||oryssuskimfourre.cyou^
 ||oryyuwyemmikl.space^
@@ -115498,6 +115691,7 @@ zpic.org##.ad-banner
 ||osczsk.lampeetlumiere.be^
 ||osd.oxygem.it^
 ||osdaj.fleekfellows.com^
+||osdrupszocu.in^
 ||osdvmhchowlvm.website^
 ||osef.co.il^
 ||oselaziffs.cyou^
@@ -115693,6 +115887,7 @@ zpic.org##.ad-banner
 ||otx23nu6rzon.prep.toppers.com^
 ||otxiytrhjrarw.website^
 ||otyjvmssiphai.online^
+||otykvxrlzibxj.website^
 ||otzads.net^
 ||otzpke.arcshop.it^
 ||otzqkansmjoik.site^
@@ -115882,6 +116077,7 @@ zpic.org##.ad-banner
 ||ovardu.com^
 ||ovarinheat.cyou^
 ||ovatelydashed.cyou^
+||ovatelyfatimid.com^
 ||ovbunoemrssaj.site^
 ||ovbxpk.nabytek-bogart.cz^
 ||ovejpmwpnlqxp.space^
@@ -116017,6 +116213,7 @@ zpic.org##.ad-banner
 ||owlstwo.com^
 ||owlthegoodies.com^
 ||owltin.com^
+||owltulip.com^
 ||owlunimmvn.com^
 ||owmjubwiggta.in^
 ||owmvwuaeledta.space^
@@ -116234,6 +116431,7 @@ zpic.org##.ad-banner
 ||ozoodywxvkwyx.site^
 ||ozoori-ss.checkoutera.com^
 ||ozoori-ss.shopperzelo.com^
+||ozotypealisp.com^
 ||ozovj.thelighttherapyinstitute.com^
 ||ozpcyftgmeetf.website^
 ||ozpdlnlotsejl.website^
@@ -116849,6 +117047,7 @@ zpic.org##.ad-banner
 ||pan.pazarama.com^
 ||panamgroup.com.pe^
 ||panaservers.com^
+||panbkgd.click^
 ||pancakesuspenseant.com^
 ||panda.kasika.io^
 ||panda.kdnet.net^
@@ -116954,6 +117153,7 @@ zpic.org##.ad-banner
 ||paradizeconstruction.com^
 ||paradocs.ru^
 ||paradox924x.pages.dev^
+||paradoxclient.xyz^
 ||parakeet.jorenvanhocht.be^
 ||parakeet.kenleyar.ai^
 ||parakeet.phantomphone.net^
@@ -118027,6 +118227,7 @@ zpic.org##.ad-banner
 ||pda7.placedesarts.com^
 ||pdaqa.fitmycar.co.nz^
 ||pdbemjjzwqcws.online^
+||pdbmlcujykqfo.website^
 ||pdbqrejamdktv.website^
 ||pdc.pool-discount.at^
 ||pdcqkazovygxp.online^
@@ -118281,6 +118482,7 @@ zpic.org##.ad-banner
 ||pennantsarkit.qpon^
 ||penniedtache.com^
 ||pennilesscomingall.com^
+||pennilooted.cfd^
 ||pennonsneology.cyou^
 ||pennynetwork.com^
 ||pennyotcstock.com^
@@ -119265,6 +119467,7 @@ zpic.org##.ad-banner
 ||pista.pecasmagicas.com.br^
 ||pistekernos.cfd^
 ||pistilairwash.cfd^
+||pisumwintle.cyou^
 ||pitaltoid.com^
 ||pitaya.devinue.com.br^
 ||pitayasamites.cfd^
@@ -119560,6 +119763,7 @@ zpic.org##.ad-banner
 ||pjisahjzjzcqe.space^
 ||pjkfjz.juken-net.com^
 ||pjlaibgzugvhq.online^
+||pjllywwgqulfn.website^
 ||pjlvhk.winkbottle.com^
 ||pjmpz.riigiduk.com^
 ||pjmryh.zapatos.es^
@@ -120442,6 +120646,7 @@ zpic.org##.ad-banner
 ||podosupsurge.com^
 ||podph.mielleorganics.com^
 ||podsolnu9hi10.com^
+||podstudioapp.com^
 ||podurankodaked.click^
 ||podwarecystoid.cfd^
 ||poefd.bigbarker.com^
@@ -120590,6 +120795,7 @@ zpic.org##.ad-banner
 ||ponesjaw.cyou^
 ||poneytinosa.rest^
 ||pongorawness.qpon^
+||ponicabysenchuse.cfd^
 ||ponitrsudizaq.online^
 ||ponjafilical.cyou^
 ||ponjaurania.cfd^
@@ -120710,6 +120916,7 @@ zpic.org##.ad-banner
 ||popxperts.com^
 ||popxyz.com^
 ||popzu-srv.live^
+||poqaskxumugko.online^
 ||poqsrzievvwqy.site^
 ||poqup.com^
 ||poqwepljjnepo.online^
@@ -121373,6 +121580,7 @@ zpic.org##.ad-banner
 ||presetrabbits.com^
 ||presidentialpurifypiteous.com^
 ||presidepickles.com^
+||press98.com^
 ||presscllad.com^
 ||presscoder.com^
 ||pressedassertpassing.com^
@@ -121827,6 +122035,7 @@ zpic.org##.ad-banner
 ||prod.csr21.net.jumia.com.gh^
 ||prod.eulerian.io^
 ||prod.event.mwm-asset-manager.mwmwebapis.com^
+||prod.events.mwm-publishing-platform.mwmwebapis.com^
 ||prod.ew.srp.navigacloud.com^
 ||prod.fennec.atp.fox^
 ||prod.html5-ads.vk-apps.com^
@@ -122523,13 +122732,13 @@ zpic.org##.ad-banner
 ||pub-5e5552f9629e4e2eadd17bbb2d62cd4a.r2.dev^
 ||pub-6a90252f6d70443d960d6ac029dbd446.r2.dev^
 ||pub-720ec92112d749e2a923776fab99461d.r2.dev^
-||pub-72295f71e45d431995028c79cf261dae.r2.dev^
 ||pub-7e21bf5022574a289ca67b5509e84015.r2.dev^
 ||pub-81f2b77f5bc841c5ae64221394d67f53.r2.dev^
 ||pub-86c95a2c899a422ebe1c96f17984252f.r2.dev^
 ||pub-8c944cde37db4a589e86137d049091b0.r2.dev^
 ||pub-8cd123cf29f247f8bf6c3b4507e3a5fb.r2.dev^
 ||pub-8d59738861b849e5a38b795cc17b1019.r2.dev^
+||pub-9156483da38d45109355f96a7ae12cc1.r2.dev^
 ||pub-9edd485f8a3c4fb1942935530b075a5d.r2.dev^
 ||pub-9f713b44098e49fc88246a955a24dd58.r2.dev^
 ||pub-a06eb79f0ebe4a6999bcc71a2227d8e3.r2.dev^
@@ -122543,7 +122752,6 @@ zpic.org##.ad-banner
 ||pub-bfc34934a91a4893817098f73415917a.r2.dev^
 ||pub-c2333fd98ad04e31be785553c40467a4.r2.dev^
 ||pub-c3947f4f3f2947e680cbf4cd2a18055d.r2.dev^
-||pub-c6d653e19fd545129fdfd7d6f8cd8b17.r2.dev^
 ||pub-c9f0444b6f604c8d8f64366bb87d456d.r2.dev^
 ||pub-cdd0dd27ae6a4aee9841d397e0496374.r2.dev^
 ||pub-ce02802067934e0eb072f69bf6427bf6.r2.dev^
@@ -122898,6 +123106,7 @@ zpic.org##.ad-banner
 ||pumpkin.abine.com^
 ||pumpkin.bellaandduke.com^
 ||pumpsblanked.com^
+||punabuse.com^
 ||puncherr.com^
 ||punchmedia.ru^
 ||punchpantherwhip.com^
@@ -123085,6 +123294,7 @@ zpic.org##.ad-banner
 ||puxypdnfammzb.online^
 ||puysis.com^
 ||puywath.cyou^
+||puyzhdttdftwu.space^
 ||puzrfouhfupuu.space^
 ||puzwsrdbdevrh.site^
 ||puzzledrally.com^
@@ -123500,6 +123710,7 @@ zpic.org##.ad-banner
 ||q70t79hxor.com^
 ||q770.whittierdailynews.com^
 ||q777.sfchronicle.com^
+||q79ioczv2lbrzqmf5jn967kq.rest^
 ||q7eygilxltqtk9hzq.cfd^
 ||q7k2m9xb.us-theeloncode.com^
 ||q7vnwa1ma7.com^
@@ -123882,6 +124093,7 @@ zpic.org##.ad-banner
 ||qfanyeojjmkmw.online^
 ||qfaofgurgui.com^
 ||qfbles.elefant.ro^
+||qfbvlvkxpxplb.online^
 ||qfc4ac1f6.com^
 ||qfc8iw6zn.com^
 ||qfcpi.functionalpatterns.com^
@@ -123934,6 +124146,7 @@ zpic.org##.ad-banner
 ||qfzuwd.alexandnova.com^
 ||qgabsbnqjtljg.online^
 ||qgauajujymtaw.site^
+||qgaxjatxmllbt.space^
 ||qgbedfrgsrnga.website^
 ||qgbhjzjoduaqe.site^
 ||qgbnjd.coches.net^
@@ -124056,6 +124269,7 @@ zpic.org##.ad-banner
 ||qhzpduwizz.com^
 ||qi.498iy4qguu1j8lruq5bto3.cyou^
 ||qi.9xbl7iw8f8jmcn2ei73fx3.cyou^
+||qi39r2ty33pv51462.cfd^
 ||qia.izerv.online^
 ||qiaafh.atlasformen.de^
 ||qiacj.koala.eco^
@@ -124263,6 +124477,7 @@ zpic.org##.ad-banner
 ||qleamb.climbing247.se^
 ||qlfqkjluvz.com^
 ||qlhbogdkshotr.website^
+||qlhjhftuamztl.site^
 ||qlihcdthteggq.site^
 ||qlink.net.mydays.de^
 ||qliqxaxsajpls.space^
@@ -124341,8 +124556,8 @@ zpic.org##.ad-banner
 ||qmfqwayni.com^
 ||qmgwny.autobarn.com.au^
 ||qmgzkb.dedoles.sk^
-||qmhv3.beer/api/ads$xmlhttprequest
-||qmhv3.beer/uploads/banners/$image,domain=qmhv3.beer
+||qmhv3.buzz/api/ads$xmlhttprequest
+||qmhv3.buzz/uploads/banners/$image,domain=qmhv3.buzz
 ||qmidm.flavoredpbco.com^
 ||qmiiln.tower.jp^
 ||qmiorcgacbpzu.space^
@@ -124402,6 +124617,7 @@ zpic.org##.ad-banner
 ||qnjpcchsedxxb.site^
 ||qnjwkwywbkhuq.online^
 ||qnlbs2m0uoto.www.videoath.com^
+||qnmdejhbr.com^
 ||qnmhf.nalgene.com^
 ||qnmjv.sokolovelaw.com^
 ||qnnfk.nakedsundays.com^
@@ -124623,6 +124839,7 @@ zpic.org##.ad-banner
 ||qqpwojgbqkvus.online^
 ||qqqbvlafzdqwr.space^
 ||qqqfrcxyeecpp.space^
+||qqqqsyndjeiiv.online^
 ||qqqwww2222222.tos-cn-shanghai.volces.com^
 ||qqrfh.pnwcomponents.com^
 ||qqrjliivwakm.com^
@@ -124805,6 +125022,7 @@ zpic.org##.ad-banner
 ||qsomqlmliiuwu.online^
 ||qspqdyprlwuep.online^
 ||qsseunyggnlic.site^
+||qssgobiffeusq.online^
 ||qssjr.farmrio.com^
 ||qsskp.legalinjuryadvocates.com^
 ||qsstats.com^
@@ -124815,6 +125033,7 @@ zpic.org##.ad-banner
 ||qsuyonnbxx.com^
 ||qswdme.modnakiecka.pl^
 ||qsx.renwr.life^
+||qsxeffbbyzyxs.website^
 ||qsxmlczgojkfr.space^
 ||qszcdmiwrcxrk.com^
 ||qszhjnugcayie.space^
@@ -124955,6 +125174,7 @@ zpic.org##.ad-banner
 ||quant.jp^
 ||quanta.la^
 ||quantcount.com^
+||quantifygolf.com^
 ||quantserve.com^
 ||quantum.gerhodd.com^
 ||quantum.newlindisability.com^
@@ -125159,6 +125379,7 @@ zpic.org##.ad-banner
 ||quintessentialcash.com^
 ||quinyiesmack.com^
 ||quiouhxxk.com^
+||quircalharry.click^
 ||quircalsyndets.com^
 ||quiritetimotesargo.qpon^
 ||quirky-product.pro^
@@ -125294,6 +125515,7 @@ zpic.org##.ad-banner
 ||qvujlogasdcdg.site^
 ||qvunfguuday.com^
 ||qvvep.minimlrefills.co.uk^
+||qvvjsjcryydwu.space^
 ||qvwaan.bellalunatoys.com^
 ||qvwcrygyfqeih.site^
 ||qvwick.mister-auto.de^
@@ -125704,6 +125926,7 @@ zpic.org##.ad-banner
 ||racgpoclwvdub.space^
 ||rachscar.cfd^
 ||racingorchestra.com^
+||racistsmorrapeele.cyou^
 ||rackedscurfcarrizo.cfd^
 ||racket.metzler.fr^
 ||racket.metzler.it^
@@ -126364,6 +126587,7 @@ zpic.org##.ad-banner
 ||readourminds.com^
 ||readpeak.com^
 ||readserv.com^
+||readthisweb.com^
 ||readto.ru^
 ||ready.capitalbankgroup.com^
 ||ready.curriculumassociates.com^
@@ -126455,6 +126679,7 @@ zpic.org##.ad-banner
 ||reavowvrilled.cyou^
 ||reawaitinsoleapodan.cyou^
 ||rebaitsgomuti.rest^
+||rebaninfern.click^
 ||rebatecircle.com^
 ||rebatesmodels.cyou^
 ||rebecsunbarb.com^
@@ -126743,6 +126968,7 @@ zpic.org##.ad-banner
 ||reducedcombat.com^
 ||reduceddiscresolute.com^
 ||reducedoverturn.com^
+||reducestermonstemmed.cfd^
 ||reducingwailingspirit.com^
 ||redughailedlythe.cfd^
 ||reduplgieaway.cyou^
@@ -126925,6 +127151,7 @@ zpic.org##.ad-banner
 ||rehearsal55.top^
 ||rehearsalagilebailed.com^
 ||rehearsominous.com^
+||rehidknarry.com^
 ||rehoeclobber.qpon^
 ||rehs.*.hu^
 ||rehtrike.com^
@@ -127341,6 +127568,7 @@ zpic.org##.ad-banner
 ||reporttk.com^
 ||reportwest-midas.codmwest.com^
 ||repos.edge42.testandtarget.omniture.com^
+||represent27.com^
 ||representationenterprise.com^
 ||representationevaluationdescription.com^
 ||representationhairchain.com^
@@ -127623,6 +127851,7 @@ zpic.org##.ad-banner
 ||retargettracker.com^
 ||retdaz.fun^
 ||retdpoddy.rest^
+||retellsveeps.com^
 ||retention.ankidecks.com^
 ||retenueyeven.com^
 ||retestscortin.rest^
@@ -127959,6 +128188,7 @@ zpic.org##.ad-banner
 ||rgqtn.thesaffronhouse.com^
 ||rgru5ztvu4c8he.gl3u1pmxg6xoenf2og.cyou^
 ||rgsampwohebpr.space^
+||rgsleocqgek.com^
 ||rgsoxfrxdalom.website^
 ||rgsql.dippindaisys.com^
 ||rgstispqfesdl.website^
@@ -128141,6 +128371,7 @@ zpic.org##.ad-banner
 ||rickeyswolvishcinched.cfd^
 ||rickmomo.fun^
 ||ricnrpnijosnm.site^
+||ricwislh.in^
 ||riczqmzn.com^
 ||rid.rainbd.com^
 ||rid.waizbd.com^
@@ -128432,6 +128663,7 @@ zpic.org##.ad-banner
 ||rkstmr.cyrillus.ch^
 ||rksywlbzwlvoz.online^
 ||rktan.shoppingresearch.net^
+||rktsfkxisbrkk.space^
 ||rktu.com^
 ||rkuaqpagcofuy.online^
 ||rkucc.readmodern.com^
@@ -128601,6 +128833,7 @@ zpic.org##.ad-banner
 ||rnevxsuzzpohp.website^
 ||rnfdcvpvjcfuc.space^
 ||rnfdgfqnpnpmi.online^
+||rnfm7ovygtil9qqjm.rest^
 ||rnfytdve.batteribyen.dk^
 ||rnfytdve.batterionline.no^
 ||rnfytdve.batterionline.se^
@@ -128725,6 +128958,7 @@ zpic.org##.ad-banner
 ||robustlamp.com^
 ||robustloaf.com^
 ||robustpsychology.com^
+||robustwillow.org^
 ||rocheguelf.cyou^
 ||rociestdromedcoppas.cyou^
 ||rocivctofjzka.space^
@@ -128922,6 +129156,7 @@ zpic.org##.ad-banner
 ||roshaders.cc^
 ||rosidlhassan.com^
 ||rosilloipomoea.cyou^
+||rosingmodemsnapps.cfd^
 ||rosolilongies.click^
 ||rossoad.com^
 ||rosssulidae.com^
@@ -128957,6 +129192,7 @@ zpic.org##.ad-banner
 ||rotsurroundings.com^
 ||rott.mazlspqnn.ru^
 ||rottencycle.com^
+||rottenmidnight.pro^
 ||rottenray.com^
 ||rottkkxuuudqz.site^
 ||rotunda.ncsl.org^
@@ -129066,6 +129302,7 @@ zpic.org##.ad-banner
 ||rpbpo.armra.com^
 ||rpcnimwhqaduc.online^
 ||rpdata.mapadelareconquista.online^
+||rpddiolllzjxc.website^
 ||rpegalclg.com^
 ||rpeylufgxcrsq.online^
 ||rpfkgf.rp-online.de^
@@ -129079,7 +129316,7 @@ zpic.org##.ad-banner
 ||rpgi979tlb.com^
 ||rpgirls.com^
 ||rpgmdabaehxco.online^
-||rphang.land^*.gif
+||rphang.bid^*.gif
 ||rphbklsatxguq.site^
 ||rphhxtvjiznxl.online^
 ||rphrhvdfjkswe.online^
@@ -129970,6 +130207,7 @@ zpic.org##.ad-banner
 ||rtbplatform.net^
 ||rtbreachads.com^
 ||rtbrenab.com^
+||rtbrkramqvigc.website^
 ||rtbscale.com^
 ||rtbserve.io^
 ||rtbsuperhub.com^
@@ -130427,6 +130665,7 @@ zpic.org##.ad-banner
 ||rup.ksoftir.cc^
 ||rup5.destinia.ru^
 ||rupgzdtrqscrx.site^
+||rupiticduhr.cfd^
 ||ruptureheft.cfd^
 ||ruqztnua.datthu.vn^
 ||ruradura.com^
@@ -130516,6 +130755,7 @@ zpic.org##.ad-banner
 ||rvcwmg.torbs.pl^
 ||rvddgeuqhxfvu.website^
 ||rvdkjn.icu^
+||rveavwwtbdqwf.website^
 ||rvecjmnxbqglj.online^
 ||rvemexwmttrcs.website^
 ||rvericwazosuy.website^
@@ -130548,6 +130788,7 @@ zpic.org##.ad-banner
 ||rvmessage.online^
 ||rvmhvgrtdzjof.space^
 ||rvmmj.ambrie.com^
+||rvmncaqmplcqk.online^
 ||rvnpdistgmlim.site^
 ||rvodbrxbuzbkz.website^
 ||rvolkknctgbvy.site^
@@ -130747,6 +130988,7 @@ zpic.org##.ad-banner
 ||ryjipx.fishing.ne.jp^
 ||ryjknw.sonnenbrillen.com^
 ||rykhshailhymz.space^
+||rykingunowing.com^
 ||ryknkrwqlndj.com^
 ||ryknsblynbifq.store^
 ||rymdtx.bladkongen.no^
@@ -132397,6 +132639,7 @@ zpic.org##.ad-banner
 ||sailordoorstep.com^
 ||saimon.nordesignsolution.com^
 ||saintjealous.com^
+||saintlytones.com^
 ||sainwertapr.com^
 ||saipsoan.net^
 ||saithdiamb.cyou^
@@ -133151,6 +133394,7 @@ zpic.org##.ad-banner
 ||sbkzujohszxzh.site^
 ||sblhp.com^
 ||sblitlemryhbv.site^
+||sblock.top^
 ||sbmods.top^
 ||sbmwgj.vidaxl.hu^
 ||sbmytranhoisr.online^
@@ -133461,6 +133705,7 @@ zpic.org##.ad-banner
 ||scintillatingscissors.com^
 ||scintillatingsilver.com^
 ||scioltoconchoremans.cfd^
+||sciotperloirwirling.cfd^
 ||sciouspavlovpundum.qpon^
 ||scispg.smu.edu.sg^
 ||scissorggrfiar.cfd^
@@ -137130,7 +137375,6 @@ zpic.org##.ad-banner
 ||server.minimuchbd.com^
 ||server.minutodeterapia.com.br^
 ||server.miraclemint.com.au^
-||server.miranarts-top.cc^
 ||server.mirhomecare.com^
 ||server.misoglowbd.com^
 ||server.misterul-anchetelor.ro^
@@ -139235,7 +139479,7 @@ zpic.org##.ad-banner
 ||sexlist.com^
 ||sexmoney.com^
 ||sexmotors.com^
-||sexnhanh3x.net^*.gif$image,domain=sexnhanh3x.net
+||sexmupxinh.pro^*.gif$image,domain=sexmupxinh.pro
 ||sexpennyauctions.com^
 ||sexpixbox.com^
 ||sexplaycam.com^
@@ -139429,7 +139673,6 @@ zpic.org##.ad-banner
 ||sgimo.gimofirst.com^
 ||sgisncwuxuiij.site^
 ||sgiujfja.com^
-||sgivertise.xyz^
 ||sgjewpnite.com^
 ||sgjobzsseszke.site^
 ||sgkazt.xlmoto.de^
@@ -139456,6 +139699,7 @@ zpic.org##.ad-banner
 ||sgpniarijjbzt.online^
 ||sgpoo.greavessports.com^
 ||sgpsa.quince.com^
+||sgpuwhtqorovz.space^
 ||sgqfzdhkuj.com^
 ||sgqjj.bitsandpiecescanada.ca^
 ||sgrbjfqxkkeud.website^
@@ -142636,6 +142880,7 @@ zpic.org##.ad-banner
 ||sharevault.cloud^
 ||sharirarichesmoghan.cfd^
 ||shark.rockyourlife.de^
+||sharkdrizzle.com^
 ||sharks.vn^
 ||sharkspilies.com^
 ||sharkvidskr.com^
@@ -142789,6 +143034,7 @@ zpic.org##.ad-banner
 ||shipminttracking.net^
 ||shippenwivern.com^
 ||shippinginsights.com^
+||shippyida.click^
 ||shipsboats.com^
 ||shipshop99.com^
 ||shipsmarter.idrivelogistics.com^
@@ -143877,6 +144123,7 @@ zpic.org##.ad-banner
 ||sio.theneweraofbarbering.com^
 ||sio2.ctox.com^
 ||sioa.chewy.com^
+||siolmbdcdodrh.website^
 ||siouanswamispurin.cyou^
 ||sip-exciting-maximum-assurance.trycloudflare.com^
 ||sipesglug.com^
@@ -143891,6 +144138,7 @@ zpic.org##.ad-banner
 ||sireepeppyreen.qpon^
 ||sireimplement.com^
 ||sireniaellipse.com^
+||sirenyamaist.rest^
 ||siresbearm.com^
 ||siresspivot.cyou^
 ||sireundermineoperative.com^
@@ -144733,6 +144981,7 @@ zpic.org##.ad-banner
 ||smb-cashback.alcatel-lucent.com.au^
 ||smb-ecommerce-upsell.rokt.com^
 ||smba.matchbook.com^
+||smbcomgsyltmp.site^
 ||smc.mcgames.bet.br^
 ||smcouxfjydhwz.site^
 ||smct.co^
@@ -149895,6 +150144,7 @@ zpic.org##.ad-banner
 ||snpmemdmxetbq.site^
 ||snqocy.jinbei-deutschland.de^
 ||snr4.canalplus.com^
+||snrndleidqmgr.site^
 ||sns.cuckoonestartstudio.com^
 ||sns.dehomespace.lt^
 ||snsdvxsisyfep.space^
@@ -150669,6 +150919,7 @@ zpic.org##.ad-banner
 ||soptimize.southwest.com^
 ||sopwmgdtpscnd.space^
 ||sopxcaozjplss.site^
+||soqlfrrzjhnjr.online^
 ||soqltkribrojx.space^
 ||soqwtxjtvglkz.website^
 ||sora.house-energy.jp^
@@ -151272,6 +151523,7 @@ zpic.org##.ad-banner
 ||splendidlinen.com^
 ||splendidstone.com^
 ||splendidsugar.com^
+||splendidwave.com^
 ||splendlddate.com^
 ||splhepaqauqdz.site^
 ||splicebook.com^
@@ -151602,6 +151854,7 @@ zpic.org##.ad-banner
 ||sqmn4wncty.com^
 ||sqmtbdof.cocunat.com^
 ||sqnffqhbkkqgw.space^
+||sqogiphyjitbi.online^
 ||sqolwzbx.almainvest.bg^
 ||sqovyrwommzik.online^
 ||sqpengg.com^
@@ -151688,7 +151941,6 @@ zpic.org##.ad-banner
 ||src.fwusercontent.com^
 ||src.secmailtrackr.com^
 ||src.vector.com^
-||src1.minibai.com^
 ||srcap.4patriots.com^
 ||srcjpleeeszmk.space^
 ||srdobglzintqm.site^
@@ -167395,6 +167647,7 @@ zpic.org##.ad-banner
 ||starkenpuggish.cyou^
 ||starkgame.zijieapi.com^
 ||starkyroamer.qpon^
+||starletatheize.com^
 ||starman.usefathom.com^
 ||starmeetonline.com^
 ||starmobmedia.com^
@@ -167444,7 +167697,6 @@ zpic.org##.ad-banner
 ||startsflow.com^
 ||startup-mobile.ap.yandex-net.ru^
 ||startup.mobile.yandex.net^
-||startvsgame.com^
 ||startwebpromo.com^
 ||starvationcalibergrid.com^
 ||starverceltium.cfd^
@@ -168637,6 +168889,7 @@ zpic.org##.ad-banner
 ||stats.crosshair.dev^
 ||stats.cruisingpower.com^
 ||stats.crunchtime.fun^
+||stats.crustat.com^
 ||stats.crypdit.com^
 ||stats.cuddlers.co.za^
 ||stats.curd.io^
@@ -169866,7 +170119,6 @@ zpic.org##.ad-banner
 ||stats.toughersports.org^
 ||stats.townnews.com^
 ||stats.tradingacademy.com^
-||stats.traffective.cloud^
 ||stats.trailassociation.uk^
 ||stats.training.fit^
 ||stats.trainsley69.me^
@@ -170381,6 +170633,7 @@ zpic.org##.ad-banner
 ||stippleit.com^
 ||stisoehfehdlnv.com^
 ||stit.buenaonda-holidays.com^
+||stitch15.com^
 ||stitches08.com^
 ||stiwa.test.de^
 ||stjkcxsematcz.online^
@@ -170900,6 +171153,7 @@ zpic.org##.ad-banner
 ||strawburn.com^
 ||strawertowmontcedrine.cfd^
 ||strawroute.com^
+||straydogsinmyass.duckdns.org^
 ||strckng.operationphoenixhealth.com^
 ||strdmm.cc^
 ||stream-all.com^
@@ -171158,6 +171412,7 @@ zpic.org##.ad-banner
 ||stylishbuds.com^
 ||styllimacupa.shop^
 ||styvjlsjnubwt.space^
+||stzhrumrxikgj.online^
 ||su.fuse.be^
 ||su.horstartsandmusic.com^
 ||su.liveislive.be^
@@ -171861,6 +172116,7 @@ zpic.org##.ad-banner
 ||surveyinghoarfrost.com^
 ||surveyrengue.cfd^
 ||surveys.executiveboard.com^
+||surveyscabbed.com^
 ||surveyscout.com^
 ||surveysnetsman.click^
 ||surveywall-api.survata.com^
@@ -172282,6 +172538,7 @@ zpic.org##.ad-banner
 ||swallow.pelias.io^
 ||swamperneral.qpon^
 ||swamplots.com^
+||swamshields.com^
 ||swan.visualma.com^
 ||swanempower.com^
 ||swankysquare.com^
@@ -172959,6 +173216,7 @@ zpic.org##.ad-banner
 ||szwzkummtjbag.online^
 ||szxnzntbkdds.com^
 ||szylpgcsrmqdr.space^
+||szznfxbxmgeuv.website^
 ||szzrkszzyg.com^
 ||t*.playdigo.live^
 ||t*.zcvh.net^
@@ -175149,7 +175407,6 @@ zpic.org##.ad-banner
 ||taposaupbend.com^
 ||tapoutmusic.com^
 ||tapozzchozi.in^
-||tapped.top^
 ||tappersrotte.com^
 ||tappx.com^
 ||taproot44.com^
@@ -176517,6 +176774,7 @@ zpic.org##.ad-banner
 ||terik.site^
 ||termagewaving.com^
 ||termcolonialhedwig.com^
+||termedbuyersevacue.cyou^
 ||terminalinmatesupreme.com^
 ||termingfigurae.com^
 ||termite.queerburners.org^
@@ -176665,6 +176923,7 @@ zpic.org##.ad-banner
 ||testz.ps.test.ajo.adobe.com^
 ||tesuquecymbid.com^
 ||tesvinobinh.cfd^
+||tesvxehmqqqcl.space^
 ||tesxmfmekkbln.space^
 ||tet-lienquangarenavn.com^
 ||tet2023.shop^
@@ -176699,6 +176958,7 @@ zpic.org##.ad-banner
 ||tetlienquan2023.website^
 ||tetmwfumvmybq.space^
 ||tetoolbox.com^
+||tetotummaguey.rest^
 ||tetquatang.vn^
 ||tetqudyeycomy.site^
 ||tetrahedron55.com^
@@ -176844,6 +177104,7 @@ zpic.org##.ad-banner
 ||tgcnwyxljrhne.website^
 ||tgcxtq.eveniahotels.com^
 ||tgdlqeqpbh.com^
+||tgdnyxtzrxihk.site^
 ||tgel2ebtx.ru^
 ||tget.me^
 ||tgfkhk.tire-hood.com^
@@ -177439,6 +177700,7 @@ zpic.org##.ad-banner
 ||tienve.pro^
 ||tienve247.com^
 ||tienvenhanhvtb.com^
+||tiersbilbi.com^
 ||tiesbcgfsmpwe.space^
 ||tieseanling.com^
 ||tieszhu.com^
@@ -178678,6 +178940,7 @@ zpic.org##.ad-banner
 ||tnwlvegywmhbr.online^
 ||tnwotuqey.com^
 ||tnxkpmfknbiwr.space^
+||tnxramxhexnwr.space^
 ||tnxvjkepouxvj.space^
 ||tnxwjnqyvosfj.website^
 ||tnxxtx.crepeerase.com^
@@ -178789,6 +179052,7 @@ zpic.org##.ad-banner
 ||tokelaunavet.cyou^
 ||token-tactics.tech^
 ||tokenads.com^
+||tokenrelay.pro^
 ||tokensguggled.com^
 ||tokoviral.online^
 ||tokti.sokolovelaw.com^
@@ -179304,6 +179568,7 @@ zpic.org##.ad-banner
 ||tpjdszootpiir.online^
 ||tpjehb.addax.com.tr^
 ||tpjhxbwkvjjvtq.com^
+||tpkzvbvlcogsx.website^
 ||tpmedia-reactads.com^
 ||tpmedia.online^
 ||tpmienbihyqtf.space^
@@ -179335,6 +179600,7 @@ zpic.org##.ad-banner
 ||tpp.diallink.com^
 ||tpp.kineticfiberinternet.com^
 ||tpp.metronet-fiber.com^
+||tpp.om-stock.com^
 ||tpp.quantumfibersavings.com^
 ||tpp.sknvrx.com^
 ||tpp.spectrumonlineoffers.com^
@@ -184037,6 +184303,7 @@ zpic.org##.ad-banner
 ||traffbiz.ru^
 ||traffboost.net^
 ||traffdaq.com^
+||traffective.cloud^
 ||traffer.biz^
 ||traffer.net^
 ||traffic-c.com^
@@ -184185,6 +184452,7 @@ zpic.org##.ad-banner
 ||trammonxylyl.com^
 ||trampcontaining.com^
 ||trampdreamalluded.com^
+||tramperlureful.click^
 ||trampoline12.com^
 ||trampsalmonsentiments.com^
 ||tramwaybungles.rest^
@@ -186469,6 +186737,7 @@ zpic.org##.ad-banner
 ||tunnel-gateway.sbs^
 ||tunnel-latest.cc^
 ||tunnel-release.cc^
+||tunnel-release.lol^
 ||tunnel-release.sbs^
 ||tunneldata.arenahotel.com.br^
 ||tunneldata.atriohoteis.com.br^
@@ -186620,6 +186889,7 @@ zpic.org##.ad-banner
 ||tuur.dxpr.com^
 ||tuusjwrgtxigs.space^
 ||tuvanruttien.com^
+||tuvmwafujkz.in^
 ||tuwgqqcfszwfp.site^
 ||tuwluyglaac.com^
 ||tuxcpf6pq.com^
@@ -186787,6 +187057,7 @@ zpic.org##.ad-banner
 ||twhojkrvypvxv.online^
 ||twhyhf.icu^
 ||twiago.com^
+||twibilssiglos.cfd^
 ||twiddlysansars.com^
 ||twifoilnewsboycandiot.qpon^
 ||twigcrucialpal.com^
@@ -186811,6 +187082,7 @@ zpic.org##.ad-banner
 ||twinrdack.com^
 ||twinrdengine.com^
 ||twinrdsyn.com^
+||twinshare.pro^
 ||twinzo.ru^
 ||twiowq.trendhim.hu^
 ||twiqestibfawp.website^
@@ -186866,6 +187138,7 @@ zpic.org##.ad-banner
 ||twspfzmzxlcyp.website^
 ||twstat.lifenewsjr.com^
 ||twtgj.yepoda.es^
+||twu-hwt.org^
 ||twubjuew.thebrennan.com^
 ||twujydoj.werkenbijwesseling.nl^
 ||twvoyaztpksnp.site^
@@ -188388,6 +188661,7 @@ zpic.org##.ad-banner
 ||unacceptable-dad.pro^
 ||unaccountablepie.com^
 ||unacutedassent.cyou^
+||unacuteloggatillume.cfd^
 ||unafirehogskin.qpon^
 ||unagedsarcous.com^
 ||unagingvb.shop^
@@ -188566,6 +188840,7 @@ zpic.org##.ad-banner
 ||ungatedequipt.cfd^
 ||ungillgaggled.cyou^
 ||ungirtgnatter.qpon^
+||ungirthlewderraif.cfd^
 ||ungluedhaikwan.cyou^
 ||unguispolearmgemels.cyou^
 ||unguisregaltylorarii.cyou^
@@ -188645,6 +188920,7 @@ zpic.org##.ad-banner
 ||unixfilesystem2.xyz^
 ||unixpop.xyz^
 ||unjckakmfywf.com^
+||unjcrxjjmmwxo.site^
 ||unjewelnotifyerika.cfd^
 ||unjfhsdntducr.website^
 ||unjnxrzonftrw.online^
@@ -189006,7 +189282,6 @@ zpic.org##.ad-banner
 ||updaight.com^
 ||update-acrobatdc.shop^
 ||update-macosx.com^
-||update-notif.com^
 ||update.cg100iii.com^
 ||update.googlecert.help^
 ||update.neewsoo.com^
@@ -189123,6 +189398,7 @@ zpic.org##.ad-banner
 ||uptimecdn.com^
 ||uptjtciycieat.online^
 ||uptomscan.cfd^
+||uptorebionts.cfd^
 ||uptracefeis.com^
 ||uptracs.com^
 ||upu.samsungelectronics.com^
@@ -189164,6 +189440,7 @@ zpic.org##.ad-banner
 ||uqd.io^
 ||uqdbg.sokolovelaw.com^
 ||uqdegkqonosal.online^
+||uqepeiux.com^
 ||uqezxdyfwcqgn.website^
 ||uqfaym.faconnable.com^
 ||uqfkr.helloryse.com^
@@ -189461,7 +189738,6 @@ zpic.org##.ad-banner
 ||usgzei.vidaxl.ch^
 ||ushasfloosytrolls.cfd^
 ||ushererwarling.com^
-||usherjusticefalling.com^
 ||ushxzrtwwxbho.space^
 ||usifzaajrpmzb.site^
 ||usihecbkdzxbw.site^
@@ -190374,6 +190650,7 @@ zpic.org##.ad-banner
 ||uw.relate.wisc.edu^
 ||uwbqgb.kyujin-ascom.com^
 ||uwcjkafbqbaxk.site^
+||uwcwpnmcrynpcs.com^
 ||uwdqokjwmnfxu.site^
 ||uwdzbo.tgw.com^
 ||uweohpauhitgm.online^
@@ -190385,6 +190662,7 @@ zpic.org##.ad-banner
 ||uwi34.metalnxt.nl^
 ||uwi34.rvs-products.nl^
 ||uwi34.rvsedelstahl.de^
+||uwiphqzydatfi.space^
 ||uwivaqwwmlpgx.website^
 ||uwkehj.tailandiaviajes.com^
 ||uwkxicztqhntk.space^
@@ -190779,6 +191057,7 @@ zpic.org##.ad-banner
 ||validmemo.com^
 ||valis-cpx.jp^
 ||valleyarmiessunflower.com^
+||valorantix.xyz^
 ||valtkadd.bramblebayco.com^
 ||valuable-noise.pro^
 ||valuabledesigner.pro^
@@ -191657,6 +191936,7 @@ zpic.org##.ad-banner
 ||vexbhrvesysec.space^
 ||vexclean-ss.checkoutera.com^
 ||vexclean-ss.shopperlo.com^
+||vexersawlsunweave.cfd^
 ||vexevutus.com^
 ||vexilladuper.cyou^
 ||vexlcier.com^
@@ -192033,7 +192313,7 @@ zpic.org##.ad-banner
 ||video.market-place.su^
 ||video.oms.eu^
 ||video.pixels.ai^
-||video.s3viphub.shop/uploads/banners$image,domain=qmhv3.beer
+||video.s3viphub.shop/uploads/banners$image,domain=qmhv3.buzz
 ||video.streamtape.com^
 ||video.videonow.ru^
 ||video231.oss-cn-beijing.aliyuncs.com^
@@ -192365,6 +192645,7 @@ zpic.org##.ad-banner
 ||viieetcombank.com^
 ||viietccombank.com^
 ||viietcombank.com^
+||viieuvkf.com^
 ||viifcktm.com^
 ||viifwjox.com^
 ||viigoecc.com^
@@ -192512,6 +192793,7 @@ zpic.org##.ad-banner
 ||vipwfa.footway.ch^
 ||vipwqpsoxnmwt.site^
 ||vipyou.bulkpowders.es^
+||viqnwvjnvoecy.online^
 ||viqonnkopkkjp.site^
 ||vira.ru^
 ||viradisazo.qpon^
@@ -192768,6 +193050,7 @@ zpic.org##.ad-banner
 ||vital.smartervitamins.com^
 ||vitalbreak.pro^
 ||vitalickitten.com^
+||vitals-prod-*.run.app^
 ||vitals.cgddrd.me^
 ||vitals.easyspirit.com^
 ||vitals.flyingpress.com^
@@ -192997,6 +193280,7 @@ zpic.org##.ad-banner
 ||vlnk.me^
 ||vlogerads.com^
 ||vlogs.deja.media^
+||vlohkmcxsxrtx.online^
 ||vlopkjmlsefwc.site^
 ||vloxhazxibons.website^
 ||vlplp.michaelstars.com^
@@ -193383,6 +193667,7 @@ zpic.org##.ad-banner
 ||voaeupazkqhgx.space^
 ||voagbd.24mx.dk^
 ||voboxeqbnjtaf.space^
+||vobxjusuptkkh.website^
 ||vocalchillydispleased.com^
 ||vocalsure.com^
 ||vocfhq.ilgiardinodeilibri.it^
@@ -194774,6 +195059,7 @@ zpic.org##.ad-banner
 ||waggonerprepay.com^
 ||waggonertributeshaky.com^
 ||waghth.democrata.com.br^
+||wagingsarsars.com^
 ||wagsad.com^
 ||wahabitanunderpinery.cfd^
 ||wahfputqy.com^
@@ -196218,6 +196504,7 @@ zpic.org##.ad-banner
 ||wecvhi.ekftei2weudt.info^
 ||wecxnxinwnjfc.online^
 ||wedauspicy.com^
+||weddeedkyoodlekooka.cyou^
 ||weddingtrap.com^
 ||wedgeac.com^
 ||wedgehastily.com^
@@ -196536,6 +196823,7 @@ zpic.org##.ad-banner
 ||wgkga5oh0.com^
 ||wgkqglotkohpe.site^
 ||wgkwfkdvltuqy.online^
+||wglzsonocfwmh.space^
 ||wgmmlpgkhleac.space^
 ||wgmxvubzck.com^
 ||wgnlbsihmxohr.space^
@@ -196655,6 +196943,7 @@ zpic.org##.ad-banner
 ||whichmeu.com^
 ||whickerkarates.com^
 ||whiddedscaly.com^
+||whiffettambur.com^
 ||whigpaoslqr.com^
 ||whimmedamies.cfd^
 ||whimsicalcanyon.com^
@@ -196909,6 +197198,7 @@ zpic.org##.ad-banner
 ||wihbqmopoxatd.site^
 ||wihejz.nolleys-mall.jp^
 ||wihiwv.repetto.jp^
+||wihnisxcymhow.space^
 ||wihwzfypz.com^
 ||wii446mffph6bonmcw.cfd^
 ||wiinvent.com.vn^
@@ -197168,6 +197458,7 @@ zpic.org##.ad-banner
 ||wittyshack.com^
 ||witwayabide.com^
 ||witwitpux.in^
+||wityd3uuym.com^
 ||witzajmqjroic.website^
 ||wiufscrwsopgb.site^
 ||wiumlqifnhvl.com^
@@ -197266,6 +197557,7 @@ zpic.org##.ad-banner
 ||wkdkmhrvhgdgq.site^
 ||wkduza2x10.com^
 ||wkffb.247blinds.co.uk^
+||wkfxeavskvedm.site^
 ||wkghcdvjmgspm.website^
 ||wkgrle.thelobsterguy.com^
 ||wkhimxmzsixtd.website^
@@ -197345,6 +197637,7 @@ zpic.org##.ad-banner
 ||wlmqenhokeeqj.site^
 ||wlmwkz.adrop.sk^
 ||wlnaukfq.com^
+||wlnkfiwbltnqq.website^
 ||wlnvzw.stanley-pmi.com^
 ||wloalafswtvlk.site^
 ||wlog.ifdo.co.kr^
@@ -197463,6 +197756,7 @@ zpic.org##.ad-banner
 ||wn4x4bzhx.com^
 ||wnaarluogbbrw.site^
 ||wnacammull.com^
+||wnacbhqgzlhpb.space^
 ||wnacug.georgiaboot.com^
 ||wnatychpldwsf.site^
 ||wnbeuabtgorcd.space^
@@ -197526,6 +197820,7 @@ zpic.org##.ad-banner
 ||wobblyfudged.com^
 ||wobqizsvitxmk.website^
 ||wobs.route.com^
+||wobsterballsy.cfd^
 ||wobtuunyjybzw.online^
 ||wocgranted.screenconnect.com^
 ||wocjywecmcmin.site^
@@ -197906,6 +198201,7 @@ zpic.org##.ad-banner
 ||wqrkuukxyoi.com^
 ||wqrn59d.com^
 ||wqs4.destinia.pt^
+||wqsfqfqexldfw.website^
 ||wqtvhnrmmgbdn.online^
 ||wqucfobhhssdn.site^
 ||wqudcv.finnishdesignshop.com^
@@ -198155,6 +198451,7 @@ zpic.org##.ad-banner
 ||wthlzk.home24.de^
 ||wthoeewyxgbyc.site^
 ||wthrlcikushhbq.com^
+||wtjtvkrwdyett.site^
 ||wtkofgtkpbjip.online^
 ||wtlfrlrhzwtru.site^
 ||wtm.interhyp.de^
@@ -198313,6 +198610,7 @@ zpic.org##.ad-banner
 ||wvmepqkoflnap.online^
 ||wvnggxfjhwdzd.online^
 ||wvnlevictrlzd.site^
+||wvoprklipinkq.space^
 ||wvoudw.magaseek.com^
 ||wvrcgqytqgsco.space^
 ||wvrp.cn^
@@ -198779,7 +199077,6 @@ zpic.org##.ad-banner
 ||www15.jtv.com^
 ||www16.jtv.com^
 ||www2-festo-com-3663994.p06.elqsandbox.com^
-||www2.0zz0.com^
 ||www2.acclivet.com^
 ||www2.acsvalves.com^
 ||www2.advp.com^
@@ -199196,6 +199493,7 @@ zpic.org##.ad-banner
 ||x7weiubb2f.com^
 ||x8.cho-chin.com^
 ||x822.mrt.com^
+||x8fjjueq11tp2tooeci.cfd^
 ||x8pngknmmcn.klzf3q7xrolpel2.cyou^
 ||x8r1f4g8jw69k1.rest^
 ||x8s007rgs.com^
@@ -199636,6 +199934,7 @@ zpic.org##.ad-banner
 ||xfyzaercjwtew.online^
 ||xfzcds.netprint.ru^
 ||xfziul.3jalbi.co.kr^
+||xg.maidismsnackle.com^
 ||xg4zw7.zuhrn4xjhyq5wm.cyou^
 ||xgatpk.latostadora.com^
 ||xgatxm3hz.ajamoye.com^
@@ -199832,6 +200131,7 @@ zpic.org##.ad-banner
 ||xipgfr3juc49mcipo7r.cfd^
 ||xiphiuselflock.com^
 ||xipteq.com^
+||xiqidkqtffeqg.online^
 ||xiqitccflxcgq.online^
 ||xiqrciamgw.com^
 ||xiqtuegppgjra.website^
@@ -200049,6 +200349,7 @@ zpic.org##.ad-banner
 ||xlmhzcnqtnqqr.site^
 ||xlmuhiaozekzh.site^
 ||xlmyydquxfxhg.website^
+||xlneeiwufswce.online^
 ||xlnkn.axparis.com^
 ||xlog*-*.tiktokv.com^
 ||xlog-va.musical.ly^
@@ -201236,6 +201537,7 @@ zpic.org##.ad-banner
 ||xmwlq.kingacsilla.com^
 ||xmxhyz.markenbaumarkt24.de^
 ||xmydsd.slotenspeciaalzaak.nl^
+||xmykmugeqibvy.space^
 ||xmyvhu.soxo.pl^
 ||xmyvtjuwanzjz.online^
 ||xmzppziqajevl.site^
@@ -201549,6 +201851,7 @@ zpic.org##.ad-banner
 ||xrotlrpauwlaa.online^
 ||xrqcamarbnhxg.website^
 ||xrqiweauoxfwn.site^
+||xrqzqwlfgguup.website^
 ||xrqzzumoujvwx.site^
 ||xrsbwd.eurobuty.com.pl^
 ||xrsthbwqqqxnh.website^
@@ -201637,6 +201940,7 @@ zpic.org##.ad-banner
 ||xswllmffbsyca.website^
 ||xswrjv.murad.com^
 ||xswvoonrbxj.com^
+||xsxgjlrvwexno.online^
 ||xsxubdgmhxfxo.online^
 ||xsyhy.cn^
 ||xsytvowz.thegrapplinggameplanfreebook.com^
@@ -201849,6 +202153,7 @@ zpic.org##.ad-banner
 ||xwafoccqlr.icu^
 ||xwafyzovqu.icu^
 ||xwbrlvpk.my.omniwell.store^
+||xwbxqofiatxzs.space^
 ||xwckberprevic.online^
 ||xwddvfoasvtxjo.com^
 ||xwdrmisubmm.com^
@@ -201939,6 +202244,7 @@ zpic.org##.ad-banner
 ||xxqfcncvtvplm.space^
 ||xxqqpe.ya-man.com^
 ||xxqtyt.eduplex.net^
+||xxrcueex1.com^
 ||xxrfps.revault.co.kr^
 ||xxrmyp.carsdirect.com^
 ||xxrvhvgqksptg.online^
@@ -202181,6 +202487,7 @@ zpic.org##.ad-banner
 ||xzwotwmqemlmj.online^
 ||xzwtxo.nurse-senka.jp^
 ||xzxbep.plantei.com.br^
+||xzyvmzviaqbqd.online^
 ||xzzcqmzxuxhue.site^
 ||xzzgndpecxrwj.online^
 ||y-track.com^
@@ -202323,6 +202630,7 @@ zpic.org##.ad-banner
 ||yaovxuizanimz.site^
 ||yapabbreviate.com^
 ||yapfairmark.com^
+||yapockdartlewider.cfd^
 ||yapockmerinos.cfd^
 ||yapoksoncer.cyou^
 ||yappybuzzle.com^
@@ -202433,6 +202741,7 @@ zpic.org##.ad-banner
 ||ybx.yahoo.co.jp^
 ||ybxajjlbsoiwx.space^
 ||ybxtipcjeulis.space^
+||ybxzbvzvkw.com^
 ||ybycgilqhqyib.website^
 ||ybysje.xxl-deals.de^
 ||ybzcmz.momoshop.com.tw^
@@ -202641,6 +202950,7 @@ zpic.org##.ad-banner
 ||yerbalist.velvetcannabis.com^
 ||yerbalist.voidresearch.shop^
 ||yernbiconic.com^
+||yerncarded.cfd^
 ||yernkalend.com^
 ||yernpostin.cyou^
 ||yes-messenger.com^
@@ -203042,6 +203352,7 @@ zpic.org##.ad-banner
 ||yknqgkiumy.com^
 ||yko.yogakledingonline.nl^
 ||ykokfoyc1v.v6fxgcjj6wk58ftiytm.cyou^
+||ykokhchmnjaao.website^
 ||ykowel.muscat.pl^
 ||ykozvjybzuctr.website^
 ||ykpxv.mirasafety.com^
@@ -203142,6 +203453,7 @@ zpic.org##.ad-banner
 ||ym7reenipl9xngnyp.cfd^
 ||ymaauz.onlywood.it^
 ||ymbbbklz4w24ikhj.public.blob.vercel-storage.com^
+||ymbitawqzrqcf.online^
 ||ymbrbjxzfdljd.online^
 ||ymcoyw.lumica.kr^
 ||ymcrvf.myelisa.com^
@@ -203231,6 +203543,7 @@ zpic.org##.ad-banner
 ||ynlfpyeifc.com^
 ||ynlodkuuacugx.site^
 ||ynlucjumrddkg.website^
+||ynmxvsficbzpe.space^
 ||ynmybzufyykyj.online^
 ||ynp76614fv3nj6i.rest^
 ||ynpkjip43x.com^
@@ -203357,6 +203670,7 @@ zpic.org##.ad-banner
 ||younetmedia.com^
 ||youngbanjo.com^
 ||youngbonnet.com^
+||youngcrayon.me^
 ||youngdawn.com^
 ||youngerupbears.cyou^
 ||youngfun.pro^
@@ -203416,6 +203730,7 @@ zpic.org##.ad-banner
 ||youstarsbuilding.com^
 ||yousuf.deshify.com^
 ||yousuf.solfafurnishers.com^
+||youthesbulbar.com^
 ||youtransfer.net^
 ||youtuber-cash.buzz^
 ||youtubesave.org^
@@ -203716,6 +204031,7 @@ zpic.org##.ad-banner
 ||yuftjgkqg.com^
 ||yugaley.info^
 ||yugdsedjhquho.space^
+||yughvwkdapzwy.site^
 ||yugkagyfbrdkl.online^
 ||yugxerli.ems-dental.com^
 ||yuhn5w31n.com^
@@ -203760,6 +204076,7 @@ zpic.org##.ad-banner
 ||yurivideo.com^
 ||yurobl.rw-co.com^
 ||yuvgqzqyryszd.website^
+||yuvzqykxovtsg.website^
 ||yuwbmzjqimdmn.space^
 ||yuwenbin.host^
 ||yuwpcczbgmolj.com^
@@ -203769,6 +204086,7 @@ zpic.org##.ad-banner
 ||yuxftr.nain.co.kr^
 ||yuxomrgsfvnxu.space^
 ||yuxxgx.somnifix.com^
+||yuyi.new.tg^
 ||yuzaslirmmsek.website^
 ||yuztrvzsjtfgo.space^
 ||yv35hqzrb8.fnljh66p79jc8gi6hric6.cyou^
@@ -204047,6 +204365,7 @@ zpic.org##.ad-banner
 ||yyuaksepmz.com^
 ||yyuoaaxcebkfj.site^
 ||yyutfzv.com^
+||yyutojgxwznyq.site^
 ||yyvkni.ottasilver.com^
 ||yyvsnx.theathletesfoot.fi^
 ||yyvvkczsfrlkn.online^
@@ -204334,6 +204653,7 @@ zpic.org##.ad-banner
 ||zaplh.splitnutrition.com^
 ||zapote.emblema.cr^
 ||zapotezincky.com^
+||zaptjvqnuewca.site^
 ||zaqxmbjhdyvmx.website^
 ||zaqxyitnwtauv.site^
 ||zaqzlyibiizhg.online^
@@ -204805,6 +205125,7 @@ zpic.org##.ad-banner
 ||zgnql.mingalondon.com^
 ||zgnuydyvcuqdt.online^
 ||zgnxnixkxhcik.website^
+||zgo964pmx5r5kh6f.rest^
 ||zgphpybgswzie.online^
 ||zgplixcxacduz.online^
 ||zgpon.heydude.uk^
@@ -204985,6 +205306,7 @@ zpic.org##.ad-banner
 ||zingmp3.pro^
 ||zingotext.pages.dev^
 ||zingshop.net^
+||zingyxi.cfd^
 ||zinim.leftonfriday.com^
 ||zinitelophich.com^
 ||zinnrakakurnm.online^
@@ -205761,6 +206083,7 @@ zpic.org##.ad-banner
 ||zsbpkschljppo.site^
 ||zscnz.sugarandheartclinic.com^
 ||zscts.pravana.com^
+||zsculbpciwwvd.space^
 ||zsdrjjcqutdnja.com^
 ||zsdrt67ki834567.mypressonline.com^
 ||zsefe.livesozy.com^
@@ -205829,6 +206152,7 @@ zpic.org##.ad-banner
 ||ztcadx.com^
 ||ztccmx.scandinavianbaby.pl^
 ||ztcpeelqlprfbowg1ii1rmb68wefry.cfd^
+||ztdejvwylxmmu.space^
 ||ztdtzegka.com^
 ||zteeavqibjsgj.space^
 ||ztehj.feelviia.com^
